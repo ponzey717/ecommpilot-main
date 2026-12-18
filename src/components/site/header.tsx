@@ -7,7 +7,7 @@ import { routes } from "@/config/routes";
 import { toolPath, tools } from "@/config/tools";
 import { NavLink } from "./nav-link";
 
-const nav = [["How It Works", routes.howItWorks]] as const;
+const nav = [["Start Here", routes.startHere]] as const;
 type MenuName = "products" | "tools" | "learn";
 
 export function SiteHeader({ dark = false }: { dark?: boolean }) {
@@ -41,26 +41,6 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
       <div className="site-container flex min-h-[72px] items-center justify-between gap-2 sm:gap-5">
         <Logo priority />
         <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary navigation">
-          <div className={`nav-dropdown ${openMenu === "products" ? "is-open" : ""}`}>
-            <button type="button" className={`nav-trigger ${textClass}`} aria-expanded={openMenu === "products"} aria-controls="products-menu" onClick={() => toggleMenu("products")}>
-              Winning Products <span aria-hidden="true">⌄</span>
-            </button>
-            {openMenu === "products" && (
-              <div id="products-menu" className="nav-popover nav-popover-wide" onClickCapture={() => setOpenMenu(null)}>
-                <div>
-                  <p>Product discovery</p>
-                  <NavLink href={routes.winningProducts} className="nav-popover-link" activeClassName="is-active"><b>Browse Winning Products</b><span>Published opportunities with demand and profit context.</span></NavLink>
-                  <NavLink href={routes.trending} className="nav-popover-link" activeClassName="is-active"><b>What&apos;s Trending</b><span>View current published products by recent SOLD evidence.</span></NavLink>
-                </div>
-                <div>
-                  <p>Browse by</p>
-                  <NavLink href={routes.markets} className="nav-popover-link" activeClassName="is-active"><b>Markets</b><span>US, UK and AU product research.</span></NavLink>
-                  <NavLink href={routes.categories} className="nav-popover-link" activeClassName="is-active"><b>Categories</b><span>Explore the public catalog by category.</span></NavLink>
-                </div>
-              </div>
-            )}
-          </div>
-
           <div className={`nav-dropdown ${openMenu === "tools" ? "is-open" : ""}`}>
             <button type="button" className={`nav-trigger ${textClass}`} aria-expanded={openMenu === "tools"} aria-controls="tools-menu" onClick={() => toggleMenu("tools")}>
               Free Tools <span aria-hidden="true">⌄</span>
@@ -78,6 +58,26 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
                       <span className="nav-tool-copy"><b>{tool.title}</b><small>{tool.category}</small></span>
                     </NavLink>
                   ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div className={`nav-dropdown ${openMenu === "products" ? "is-open" : ""}`}>
+            <button type="button" className={`nav-trigger ${textClass}`} aria-expanded={openMenu === "products"} aria-controls="products-menu" onClick={() => toggleMenu("products")}>
+              Find Products <span aria-hidden="true">⌄</span>
+            </button>
+            {openMenu === "products" && (
+              <div id="products-menu" className="nav-popover nav-popover-wide" onClickCapture={() => setOpenMenu(null)}>
+                <div>
+                  <p>Product discovery</p>
+                  <NavLink href={routes.winningProducts} className="nav-popover-link" activeClassName="is-active"><b>Browse Winning Products</b><span>Published opportunities with demand and profit context.</span></NavLink>
+                  <NavLink href={routes.trending} className="nav-popover-link" activeClassName="is-active"><b>What&apos;s Trending</b><span>View current published products by recent SOLD evidence.</span></NavLink>
+                </div>
+                <div>
+                  <p>Browse by</p>
+                  <NavLink href={routes.markets} className="nav-popover-link" activeClassName="is-active"><b>Markets</b><span>US, UK and AU product research.</span></NavLink>
+                  <NavLink href={routes.categories} className="nav-popover-link" activeClassName="is-active"><b>Categories</b><span>Explore the public catalog by category.</span></NavLink>
                 </div>
               </div>
             )}
@@ -105,8 +105,8 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
           <details className="relative xl:hidden">
             <summary className="menu-button" aria-label="Navigation menu"><span></span><span></span><span></span></summary>
             <nav className="mobile-menu" aria-label="Mobile navigation">
-              <NavLink href={routes.winningProducts} className="mobile-menu-link" activeClassName="bg-[var(--surface-soft)] !text-[var(--blue)]">Winning Products</NavLink>
               <NavLink href={routes.freeTools} className="mobile-menu-link" activeClassName="bg-[var(--surface-soft)] !text-[var(--blue)]">Free Tools</NavLink>
+              <NavLink href={routes.winningProducts} className="mobile-menu-link" activeClassName="bg-[var(--surface-soft)] !text-[var(--blue)]">Find Products</NavLink>
               {nav.map(([label, href]) => (
                 <NavLink key={href} href={href} className="mobile-menu-link" activeClassName="bg-[var(--surface-soft)] !text-[var(--blue)]">{label}</NavLink>
               ))}

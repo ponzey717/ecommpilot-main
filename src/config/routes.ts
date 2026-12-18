@@ -4,7 +4,7 @@ export const routes = {
   home: "/",
   winningProducts: "/winning-products",
   trending: "/whats-trending",
-  howItWorks: "/#how-it-works",
+  startHere: "/#start-here",
   markets: "/markets",
   categories: "/categories",
   freeTools: "/free-tools",

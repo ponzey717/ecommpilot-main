@@ -26,11 +26,11 @@ export const siteConfig = {
   url: publicSiteUrl,
   appUrl,
   locale: "en",
-  title: "eCommPilot | Winning Products for eBay Dropshippers",
+  title: "eCommPilot | Free eBay Tools, Seller Guides and Winning Products",
   shortTitle: "eCommPilot",
   description:
-    "Research-backed winning products, supplier data and ready-to-list information for eBay dropshippers in the US, UK and Australia.",
-  positioning: "Winning Products for eBay Dropshippers",
+    "Free eBay fee and profit calculators, practical seller guides and researched product ideas for eBay sellers in the US, UK and Australia.",
+  positioning: "Everything an eBay seller needs, in one place",
   markets: [
     { code: "US", name: "United States", slug: "us" },
     { code: "UK", name: "United Kingdom", slug: "uk" },

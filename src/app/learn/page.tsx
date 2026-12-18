@@ -27,8 +27,8 @@ const tracks = [
   {
     title: "Supplier Validation",
     text: "Understand exact-product matching, variants, stock signals, delivery, supplier quality and why a backup supplier can matter.",
-    action: "See How It Works",
-    href: routes.howItWorks,
+    action: "Start Here",
+    href: routes.startHere,
   },
   {
     title: "Fees & Profit",

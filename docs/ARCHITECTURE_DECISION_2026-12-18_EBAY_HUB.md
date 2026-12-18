@@ -35,3 +35,11 @@ site plan" doc (Claude Docs) and the "eBay keyword tracker" sheet.
 - Newsletter box: needs a provider and a storage decision.
 - Analytics: needs a measurement ID.
 - Supplier directory, country switch, new menu and homepage are later phases.
+
+## Phase 2 (homepage and menu)
+
+- Homepage headline is now "Everything an eBay seller needs, in one place."
+- A "What do you want to do?" block links only to pages that already exist. No dead links and no unfinished routes in the sitemap.
+- Header menu order: Free Tools, Find Products, Start Here, Seller Academy.
+- Site title and description describe the hub, not only dropshipping.
+- Country switch, supplier directory and new calculators come in later phases.
