@@ -109,3 +109,16 @@ Do not commit:
 - payment keys;
 - supplier API secrets;
 - eBay production secrets.
+
+### Newsletter (all server-side, never `NEXT_PUBLIC_`)
+
+The footer signup stores subscribers in a Hostinger MySQL database (table is created
+on first use) and sends the confirmation email from a Hostinger mailbox. Without these
+variables the form answers "unavailable" and nothing is stored.
+
+| Variable | Meaning |
+| --- | --- |
+| `NEWSLETTER_SECRET` | 32+ random characters used to sign confirm and unsubscribe links |
+| `NEWSLETTER_DB_USER`, `NEWSLETTER_DB_PASSWORD`, `NEWSLETTER_DB_NAME` | MySQL credentials. Host defaults to `127.0.0.1`, port `3306` |
+| `NEWSLETTER_SMTP_USER`, `NEWSLETTER_SMTP_PASSWORD` | Mailbox login. Host defaults to `smtp.hostinger.com`, port `465` |
+| `NEWSLETTER_FROM` | Optional sender, default `eCommPilot <mailbox>` |

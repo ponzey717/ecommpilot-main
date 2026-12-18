@@ -31,7 +31,7 @@ export default function PrivacyPage() {
       />
       <section className="py-14 md:py-18">
         <div className="site-container max-w-4xl">
-          <p className="mb-6 text-sm font-bold text-[var(--muted)]">Last updated: 14 September 2026</p>
+          <p className="mb-6 text-sm font-bold text-[var(--muted)]">Last updated: 18 December 2026</p>
           <div className="grid gap-5">
             <Section title="1. Information we process">
               <p>
@@ -176,6 +176,16 @@ export default function PrivacyPage() {
               <p>
                 Privacy and data-protection requests can be submitted through the eCommPilot Support
                 page or through the owner of the workspace that controls your account.
+              </p>
+            </Section>
+            <Section title="14. Newsletter emails">
+              <p>
+                If you subscribe to the eCommPilot newsletter, we store your email address, the
+                time you signed up and confirmed, and your subscription status. We use it only to
+                send the newsletter and to honour unsubscribes. We send a confirmation email first
+                and add you only after you click the link. Every newsletter includes an
+                unsubscribe link, and you can ask us to delete your address using the contact
+                routes above.
               </p>
             </Section>
           </div>

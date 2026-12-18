@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./logo";
 import { routes } from "@/config/routes";
+import { NewsletterBox } from "./newsletter-box";
 
 export function SiteFooter() {
   return (
@@ -41,6 +42,9 @@ export function SiteFooter() {
             <Link href={routes.dataDeletion}>Data Deletion</Link>
           </div>
         </div>
+      </div>
+      <div className="border-t border-[var(--border)]">
+        <div className="site-container max-w-3xl py-8"><NewsletterBox /></div>
       </div>
       <div className="border-t border-[var(--border)]">
         <div className="site-container flex flex-col gap-2 py-5 text-xs text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
