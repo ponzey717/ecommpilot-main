@@ -12,13 +12,7 @@ const steps = [
   ["04", "Keep it in view", "Watch for changes after choosing a product."],
 ] as const;
 
-const featuredTools = ["profit-margin-calculator", "ebay-fee-estimator", "title-length-checker"] as const;
-
-const plans = [
-  ["Free", "Explore the public catalog and tools", "Start with the essentials."],
-  ["Pro", "Go deeper into product research", "More supplier and workflow access."],
-  ["Premium", "For advanced research workflows", "The broadest configured access."],
-] as const;
+const featuredTools = ["profit-margin-calculator", "ebay-fee-calculator", "title-length-checker"] as const;
 
 export default function Home() {
   return (
@@ -33,7 +27,7 @@ export default function Home() {
             </p>
             <div className="home-hero-actions">
               <Link href={routes.winningProducts} className="button button-cyan">Browse winning products</Link>
-              <Link href={routes.pricing} className="button button-dark-ghost">Compare memberships</Link>
+              <Link href={routes.freeTools} className="button button-dark-ghost">Use free tools</Link>
             </div>
             <p className="home-hero-note">US, UK &amp; AU markets · Supplier evidence · Profit tools</p>
           </div>
@@ -107,31 +101,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="pricing" className="home-section home-pricing scroll-mt-24">
-        <div className="site-container">
-          <div className="home-section-head">
-            <div>
-              <p className="eyebrow">Your next step</p>
-              <h2>Research at your pace.</h2>
-              <p>Start exploring for free. Compare access levels before choosing a membership.</p>
-            </div>
-            <Link href={routes.pricing} className="home-text-link">Compare memberships <span aria-hidden="true">↗</span></Link>
-          </div>
-          <div className="home-plan-grid">
-            {plans.map(([name, title, description], index) => (
-              <article className={index === 1 ? "home-plan home-plan-featured" : "home-plan"} key={name}>
-                <p className="eyebrow">{name}</p>
-                <h3>{title}</h3>
-                <p>{description}</p>
-                <Link href={`${routes.join}?plan=${name.toLowerCase()}`} className={index === 1 ? "button button-primary" : "button button-secondary"}>
-                  {name === "Free" ? "Explore free" : `Explore ${name}`}
-                </Link>
-              </article>
-            ))}
-          </div>
-          <p className="home-pricing-note">Paid prices and exact allowances will be shown before subscriptions are offered.</p>
-        </div>
-      </section>
     </PageShell>
   );
 }

@@ -68,6 +68,11 @@ const nextConfig: NextConfig = {
         destination: "/sitemap.xml",
         permanent: true,
       },
+      // The fee tool now lives at the URL people search for. Permanent: the old URL is retired.
+      { source: "/free-tools/ebay-fee-estimator", destination: "/free-tools/ebay-fee-calculator", permanent: true },
+      // Memberships are paused. Temporary (307) redirects so the pages can return later.
+      { source: "/pricing", destination: "/free-tools", permanent: false },
+      { source: "/get-started", destination: "/free-tools", permanent: false },
       {
         source: "/author/amzee459/:path*",
         destination: "/about",

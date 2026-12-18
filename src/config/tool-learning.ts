@@ -9,7 +9,7 @@ const feeSource = { label: "eBay US selling fees", href: "https://www.ebay.com/h
 const listingSource = { label: "eBay listing guidance", href: "https://www.ebay.com/help/selling/listings" };
 
 export const toolLearning: Record<string, ToolLearning> = {
-  "ebay-fee-estimator": {
+  "ebay-fee-calculator": {
     steps: ["Choose the listing marketplace and the seller profile that matches your account.", "Confirm the category and any Store, Shop, Pro, international or performance conditions; use manual mode when the preset is not eligible.", "Compare the fee lines and estimated payout with a current transaction or official fee table."],
     mistake: "A published percentage is rarely the whole charge. Fixed order fees, buyer-paid shipping, tax in a fee base and account-specific extras can change the total.",
     faq: [{ question: "Is the seller payout my profit?", answer: "No. Payout is revenue after the estimated eBay fees; supplier cost, postage and other expenses still need to be subtracted." }, { question: "Why did the tool switch to manual fees?", answer: "The selected account or marketplace combination is outside the reviewed preset. Enter the rates that apply to your account rather than assuming a universal fee." }],

@@ -1,5 +1,5 @@
 export const toolResultHelp: Record<string, string> = {
-  "ebay-fee-estimator": "Total fees combine the selected marketplace calculation with extra charges you entered. Seller payout is revenue after those fees, before product and delivery costs.",
+  "ebay-fee-calculator": "Total fees combine the selected marketplace calculation with extra charges you entered. Seller payout is revenue after those fees, before product and delivery costs.",
   "profit-margin-calculator": "Net profit is what remains after entered costs. Margin compares that profit with sale revenue; ROI compares it with landed supplier cost. Missing costs make both percentages optimistic.",
   "title-length-checker": "The counter reports Unicode characters against the standard 80-character title field. A title within the limit still needs accurate product details.",
   "ebay-break-even-calculator": "Break-even is the first cent that covers entered costs and fees. A profit target raises the price floor; neither figure proves buyers will pay it.",

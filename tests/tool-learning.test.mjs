@@ -4,7 +4,7 @@ import { tools } from "../src/config/tools.ts";
 import { toolLearning } from "../src/config/tool-learning.ts";
 
 test("every non-fee tool owns practical guidance and an official reference", () => {
-  for (const tool of tools.filter((item) => item.slug !== "ebay-fee-estimator")) {
+  for (const tool of tools.filter((item) => item.slug !== "ebay-fee-calculator")) {
     const guide = toolLearning[tool.slug];
     assert.ok(guide, `Missing guidance for ${tool.slug}`);
     assert.equal(guide.steps.length, 3);

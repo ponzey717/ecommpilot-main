@@ -7,7 +7,7 @@ const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
 const visit = (slug) => page.goto(`${origin}/free-tools/${slug}`, { waitUntil: "networkidle" });
 
 try {
-  await visit("ebay-fee-estimator");
+  await visit("ebay-fee-calculator");
   const marketHelp = page.getByRole("button", { name: "Help: eBay marketplace" });
   await marketHelp.focus();
   await marketHelp.press("Enter");

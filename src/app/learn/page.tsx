@@ -51,8 +51,8 @@ const tracks = [
   {
     title: "Monitoring After Listing",
     text: "Learn what to recheck after a product is selected: supplier availability, shipping, economics, research freshness and alert states.",
-    action: "Explore the Platform",
-    href: routes.pricing,
+    action: "Open Free Tools",
+    href: routes.freeTools,
   },
 ] as const;
 

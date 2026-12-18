@@ -16,10 +16,12 @@ export function SavedResults({ toolSlug, toolName, snapshot }: { toolSlug: strin
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
     try {
-      const stored = JSON.parse(window.localStorage.getItem(storageKey) ?? "[]") as SavedToolRecord[];
+      // The fee tool moved from /ebay-fee-estimator to /ebay-fee-calculator: keep lists saved under the old key.
+      const legacyKey = toolSlug === "ebay-fee-calculator" ? "ecommpilot:saved:ebay-fee-estimator" : null;
+      const stored = JSON.parse(window.localStorage.getItem(storageKey) ?? (legacyKey ? window.localStorage.getItem(legacyKey) : null) ?? "[]") as SavedToolRecord[];
       queueMicrotask(() => { if (Array.isArray(stored)) setRecords(stored.slice(0, MAX_ROWS)); setHydrated(true); });
     } catch { window.localStorage.removeItem(storageKey); queueMicrotask(() => setHydrated(true)); }
-  }, [storageKey]);
+  }, [storageKey, toolSlug]);
   useEffect(() => { if (hydrated) window.localStorage.setItem(storageKey, JSON.stringify(records.slice(0, MAX_ROWS))); }, [hydrated, records, storageKey]);
   const chosen = useMemo(() => records.filter((record) => selected.includes(record.id)), [records, selected]);
   const add = () => {

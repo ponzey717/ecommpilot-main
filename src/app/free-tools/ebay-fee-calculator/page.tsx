@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { ToolPageIntro } from "@/components/tools/tool-page-intro";
 import { toolSeo } from "@/config/tool-seo";
 
-const path = "/free-tools/ebay-fee-estimator";
+const path = "/free-tools/ebay-fee-calculator";
 
-export const metadata: Metadata = buildMetadata({ title: toolSeo["ebay-fee-estimator"].title, description: toolSeo["ebay-fee-estimator"].description, path });
+export const metadata: Metadata = buildMetadata({ title: toolSeo["ebay-fee-calculator"].title, description: toolSeo["ebay-fee-calculator"].description, path });
 
 export default function Page() {
   return (
@@ -34,7 +34,7 @@ export default function Page() {
       <section className="tool-page-body">
         <div className="site-container">
           <EbayFeeEstimator />
-          <ToolGuide slug="ebay-fee-estimator" />
+          <ToolGuide slug="ebay-fee-calculator" />
         </div>
       </section>
     </PageShell>

@@ -6,9 +6,8 @@ import { Logo } from "./logo";
 import { routes } from "@/config/routes";
 import { toolPath, tools } from "@/config/tools";
 import { NavLink } from "./nav-link";
-import { AccountControl } from "./account-control";
 
-const nav = [["How It Works", routes.howItWorks], ["Pricing", routes.pricing]] as const;
+const nav = [["How It Works", routes.howItWorks]] as const;
 type MenuName = "products" | "tools" | "learn";
 
 export function SiteHeader({ dark = false }: { dark?: boolean }) {
@@ -103,7 +102,6 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
           </div>
         </nav>
         <div className="flex items-center gap-2">
-          <AccountControl />
           <details className="relative xl:hidden">
             <summary className="menu-button" aria-label="Navigation menu"><span></span><span></span><span></span></summary>
             <nav className="mobile-menu" aria-label="Mobile navigation">

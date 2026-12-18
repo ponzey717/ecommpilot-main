@@ -5,7 +5,7 @@ import { chromium } from "playwright";
 const origin = process.env.TOOL_QA_ORIGIN ?? "http://localhost:3116";
 const output = process.env.TOOL_QA_OUTPUT ?? "docs/visual-evidence/tool-premium-review/after";
 const slugs = [
-  "ebay-fee-estimator", "profit-margin-calculator", "title-length-checker",
+  "ebay-fee-calculator", "profit-margin-calculator", "title-length-checker",
   "ebay-break-even-calculator", "ebay-promoted-listings-calculator", "ebay-best-offer-calculator",
   "ebay-shipping-profit-calculator", "ebay-sell-through-rate-calculator",
   "ebay-image-resizer", "ebay-html-description-cleaner",
