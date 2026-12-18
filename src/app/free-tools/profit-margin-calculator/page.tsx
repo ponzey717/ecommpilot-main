@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/site/page-shell";
 import { ProfitMarginCalculator } from "@/components/tools/ep11-calculators";
+import { AdSlot } from "@/components/ads/ad-slot";
+import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
@@ -32,9 +34,11 @@ export default function Page() {
       />
       <ToolPageIntro title="eBay Profit Calculator" description="Estimate net profit, margin, ROI and break-even price from your own costs and fee assumptions." />
       <section className="tool-page-body">
-        <div className="site-container">
+        <div className="site-container tool-layout"><div className="tool-main">
           <ProfitMarginCalculator />
+          <AdSlot size="banner" id="tool-under-result" />
           <ToolGuide slug="profit-margin-calculator" />
+        </div><ToolRail slug="profit-margin-calculator" />
         </div>
       </section>
     </PageShell>

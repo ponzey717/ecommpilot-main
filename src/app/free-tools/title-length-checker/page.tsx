@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/site/page-shell";
 import { TitleLengthChecker } from "@/components/tools/ep11-calculators";
+import { AdSlot } from "@/components/ads/ad-slot";
+import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
@@ -31,9 +33,11 @@ export default function Page() {
       />
       <ToolPageIntro title="eBay Title Length Checker" description="Draft your listing title and check the standard 80-character limit as you type." />
       <section className="tool-page-body">
-        <div className="site-container">
+        <div className="site-container tool-layout"><div className="tool-main">
           <TitleLengthChecker />
+          <AdSlot size="banner" id="tool-under-result" />
           <ToolGuide slug="title-length-checker" />
+        </div><ToolRail slug="title-length-checker" />
         </div>
       </section>
     </PageShell>
