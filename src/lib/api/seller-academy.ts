@@ -1,4 +1,5 @@
 import type { GrowthGuide } from "@/content/growth-guides";
+import { academyGuides } from "@/content/academy";
 
 function apiOrigin(): string | undefined {
   const value = process.env.ECOMMPILOT_API_BASE_URL?.trim();
@@ -21,7 +22,11 @@ function validArticle(value: unknown): value is GrowthGuide {
     && Array.isArray(article.processFlow) && Array.isArray(article.screenshotRequirements);
 }
 
-export async function getPublishedAcademyGuides(): Promise<GrowthGuide[]> {
+function localPublishedGuides(): GrowthGuide[] {
+  return academyGuides.filter((guide) => guide.status === "published" && Date.parse(guide.datePublished ?? "") <= Date.now());
+}
+
+async function fetchApiGuides(): Promise<GrowthGuide[]> {
   const origin = apiOrigin();
   if (!origin) return [];
   try {
@@ -31,6 +36,14 @@ export async function getPublishedAcademyGuides(): Promise<GrowthGuide[]> {
     if (!payload || typeof payload !== "object" || !Array.isArray((payload as { articles?: unknown }).articles)) return [];
     return (payload as { articles: unknown[] }).articles.filter(validArticle).map((article) => ({ ...article, status: "published" as const }));
   } catch { return []; }
+}
+
+// Guides written in this repository come first; guides from the app API follow. Slugs are unique.
+export async function getPublishedAcademyGuides(): Promise<GrowthGuide[]> {
+  const local = localPublishedGuides();
+  const seen = new Set(local.map((guide) => guide.slug));
+  const remote = (await fetchApiGuides()).filter((guide) => !seen.has(guide.slug));
+  return [...local, ...remote].sort((a, b) => Date.parse(b.datePublished ?? "") - Date.parse(a.datePublished ?? ""));
 }
 
 export async function getPublishedAcademyGuide(slug: string): Promise<GrowthGuide | undefined> {

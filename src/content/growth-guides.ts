@@ -1,3 +1,5 @@
+export type AcademyTopic = "Start selling" | "Fees" | "Research" | "Suppliers" | "Economics" | "Listings" | "Operations" | "Fix a problem";
+
 export type GrowthGuide = {
   slug: string;
   title: string;
@@ -18,7 +20,7 @@ export type GrowthGuide = {
   tools: { label: string; href: string }[];
   sources: { label: string; url: string; checkedAt: string }[];
   screenshotRequirements: string[];
-  topic: "Research" | "Suppliers" | "Economics" | "Listings" | "Operations";
+  topic: AcademyTopic;
   readingMinutes: number;
   processFlow: string[];
 };
