@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/site/page-shell";
 import { EbayFeeEstimator } from "@/components/tools/ep11-calculators";
+import { AdSlot } from "@/components/ads/ad-slot";
+import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
@@ -32,9 +34,11 @@ export default function Page() {
       />
       <ToolPageIntro title="eBay Fee Calculator" description="Estimate marketplace fees and seller payout using the assumptions for your market, category and account." />
       <section className="tool-page-body">
-        <div className="site-container">
+        <div className="site-container tool-layout"><div className="tool-main">
           <EbayFeeEstimator />
+          <AdSlot size="banner" id="tool-under-result" />
           <ToolGuide slug="ebay-fee-calculator" />
+        </div><ToolRail slug="ebay-fee-calculator" />
         </div>
       </section>
     </PageShell>

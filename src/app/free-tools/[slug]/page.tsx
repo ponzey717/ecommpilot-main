@@ -6,6 +6,8 @@ import { HtmlCleaner } from "@/components/tools/html-cleaner";
 import { ImageResizer } from "@/components/tools/image-resizer";
 import { PageShell } from "@/components/site/page-shell";
 import { ToolPageIntro } from "@/components/tools/tool-page-intro";
+import { AdSlot } from "@/components/ads/ad-slot";
+import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getTool, newToolSlugs, toolPath } from "@/config/tools";
@@ -31,10 +33,11 @@ export default async function ToolPage({ params }: Props) {
   return <PageShell darkHeader>
     <JsonLd data={[softwareApplicationSchema({ name: tool.title, description: tool.summary, path }), breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Free Tools", path: "/free-tools" }, { name: tool.title, path }])]} />
     <ToolPageIntro title={tool.title} description={tool.summary} />
-    <section className="tool-page-body"><div className="site-container">
+    <section className="tool-page-body"><div className="site-container tool-layout"><div className="tool-main">
       {slug === "ebay-image-resizer" ? <ImageResizer /> : slug === "ebay-html-description-cleaner" ? <HtmlCleaner /> : <AdvancedCalculator slug={slug as Parameters<typeof AdvancedCalculator>[0]["slug"]} />}
+      <AdSlot size="banner" id="tool-under-result" />
       <ToolGuide slug={slug} />
       <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-[20px] bg-[#0b2a5c] p-6 text-white"><p className="max-w-2xl text-sm leading-6">Use the tool with your own evidence, then explore current Winning Products for your market.</p><Link href="/winning-products" className="button button-primary">Browse Winning Products</Link></div>
-    </div></section>
+    </div><ToolRail slug={slug} /></div></section>
   </PageShell>;
 }
