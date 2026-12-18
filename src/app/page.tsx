@@ -5,14 +5,16 @@ import { PageShell } from "@/components/site/page-shell";
 import { routes } from "@/config/routes";
 import { tools, toolPath } from "@/config/tools";
 
-const steps = [
-  ["01", "Find a product", "Browse published opportunities for your eBay market."],
-  ["02", "Check the evidence", "Review demand, supplier, delivery and profit context."],
-  ["03", "Prepare your listing", "Use the listing information available to your plan."],
-  ["04", "Keep it in view", "Watch for changes after choosing a product."],
+const doors = [
+  ["%", "Calculate fees and profit", "Work out what you keep from a sale in the US, UK or Australia.", "/free-tools/ebay-fee-calculator"],
+  ["▤", "Learn to sell on eBay", "Plain guides from your first listing to better margins.", routes.learn],
+  ["◎", "Find a product to sell", "Researched products with demand, supplier and profit context.", routes.winningProducts],
+  ["↗", "See what is selling now", "Published products ranked by recent sold evidence.", routes.trending],
+  ["⇄", "Compare US, UK and AU", "See how each marketplace differs before you list.", routes.markets],
+  ["▦", "Browse by category", "Explore the catalogue one eBay category at a time.", routes.categories],
 ] as const;
 
-const featuredTools = ["profit-margin-calculator", "ebay-fee-calculator", "title-length-checker"] as const;
+const featuredTools = ["ebay-fee-calculator", "profit-margin-calculator", "title-length-checker"] as const;
 
 export default function Home() {
   return (
@@ -20,18 +22,40 @@ export default function Home() {
       <section className="home-hero">
         <div className="site-container home-hero-grid">
           <div className="home-hero-copy">
-            <p className="home-overline">Product research for eBay sellers</p>
-            <h1>Stop Searching. <span>Start Listing Winning eBay Products.</span></h1>
+            <p className="home-overline">Free tools and guides for eBay sellers</p>
+            <h1>Everything an eBay seller needs, <span>in one place.</span></h1>
             <p className="home-hero-description">
-              Discover published opportunities with demand, supplier and profit context in one place. Make your next listing decision with clearer evidence.
+              Free fee and profit calculators, simple guides and researched product ideas for eBay sellers in the US, UK and Australia. Check the numbers before you list.
             </p>
             <div className="home-hero-actions">
-              <Link href={routes.winningProducts} className="button button-cyan">Browse winning products</Link>
-              <Link href={routes.freeTools} className="button button-dark-ghost">Use free tools</Link>
+              <Link href="/free-tools/ebay-fee-calculator" className="button button-cyan">Calculate my fees</Link>
+              <Link href={routes.learn} className="button button-dark-ghost">Learn to sell</Link>
             </div>
-            <p className="home-hero-note">US, UK &amp; AU markets · Supplier evidence · Profit tools</p>
+            <p className="home-hero-note">US, UK &amp; AU markets · Free tools · Seller guides</p>
           </div>
           <LiveHeroSnapshot />
+        </div>
+      </section>
+
+      <section id="start-here" className="home-section home-tools scroll-mt-24">
+        <div className="site-container">
+          <div className="home-section-head">
+            <div>
+              <p className="eyebrow">Start here</p>
+              <h2>What do you want to do?</h2>
+              <p>Pick the job in front of you. Every page is free and needs no account.</p>
+            </div>
+          </div>
+          <div className="home-tool-grid">
+            {doors.map(([symbol, title, description, href]) => (
+              <Link key={href} href={href} className="home-tool-card">
+                <span className="home-tool-symbol" aria-hidden="true">{symbol}</span>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <span className="home-tool-arrow" aria-hidden="true">↗</span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -52,27 +76,6 @@ export default function Home() {
             <Link href="/winning-products/au"><span className="fi fi-au" aria-hidden="true" />AU</Link>
           </nav>
           <CatalogProductGrid sort="most_sold" limit={3} />
-        </div>
-      </section>
-
-      <section id="how-it-works" className="home-section home-workflow scroll-mt-24">
-        <div className="site-container">
-          <div className="home-section-head">
-            <div>
-              <p className="eyebrow">How it works</p>
-              <h2>From discovery to decision.</h2>
-              <p>A simple path through the product work that matters.</p>
-            </div>
-          </div>
-          <div className="home-steps">
-            {steps.map(([number, title, description]) => (
-              <div className="home-step" key={number}>
-                <span>{number}</span>
-                <h3>{title}</h3>
-                <p>{description}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -101,6 +104,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="home-section home-workflow">
+        <div className="site-container">
+          <div className="home-section-head">
+            <div>
+              <p className="eyebrow">How we keep it honest</p>
+              <h2>Numbers you can check.</h2>
+              <p>Fee results show the schedule they use and when it was last reviewed. Product pages show only evidence we hold. We are an independent site, not affiliated with eBay.</p>
+            </div>
+            <Link href={routes.about} className="home-text-link">About eCommPilot <span aria-hidden="true">↗</span></Link>
+          </div>
+        </div>
+      </section>
     </PageShell>
   );
 }

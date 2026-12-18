@@ -9,8 +9,8 @@ export function SiteFooter() {
         <div>
           <Logo />
           <p className="mt-4 max-w-md text-sm leading-6 text-[var(--muted)]">
-            Research-backed product opportunities, supplier context and listing-ready
-            information for eBay dropshippers.
+            Free eBay fee and profit tools, plain seller guides and researched
+            product ideas for sellers in the US, UK and Australia.
           </p>
         </div>
         <div>
