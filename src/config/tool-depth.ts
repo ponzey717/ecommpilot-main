@@ -9,7 +9,7 @@ export type ToolDepth = {
 };
 
 export const toolDepth: Record<string, ToolDepth> = {
-  "ebay-fee-estimator": {
+  "ebay-fee-calculator": {
     style: "ledger",
     heading: "Understand the fee before you price the item",
     context: [

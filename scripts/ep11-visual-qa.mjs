@@ -10,7 +10,7 @@ const sizes = [
 ];
 const core = ["/", "/winning-products", "/free-tools", "/pricing", "/learn"];
 const tools = [
-  "ebay-fee-estimator", "profit-margin-calculator", "title-length-checker",
+  "ebay-fee-calculator", "profit-margin-calculator", "title-length-checker",
   "ebay-break-even-calculator", "ebay-promoted-listings-calculator",
   "ebay-best-offer-calculator", "ebay-shipping-profit-calculator",
   "ebay-sell-through-rate-calculator", "ebay-image-resizer",
@@ -53,7 +53,7 @@ for (const size of sizes) {
     await page.getByLabel(/eBay selling fee rate/).fill("10");
     await page.getByLabel(/Fixed transaction fee/).fill("0.30");
     if (!(await page.getByText("$22.56", { exact: true }).first().isVisible())) failures.push("Break-even calculator did not update to the expected value");
-    await page.goto(base + "/free-tools/ebay-fee-estimator", { waitUntil: "domcontentloaded" });
+    await page.goto(base + "/free-tools/ebay-fee-calculator", { waitUntil: "domcontentloaded" });
     await page.getByLabel("Item selling price").fill("40");
     await page.getByLabel(/Buyer-paid sales tax/).fill("5");
     await page.getByLabel("eBay selling fee rate").fill("10");

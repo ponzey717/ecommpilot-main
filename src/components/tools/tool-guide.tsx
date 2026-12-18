@@ -14,7 +14,7 @@ export function ToolGuide({ slug }: { slug: string }) {
   const depth = toolDepth[slug];
   const learning = toolLearning[slug];
   if (!tool || !depth || !learning) return null;
-  const references = slug === "ebay-fee-estimator" || slug === "profit-margin-calculator" ? feeReferences : [learning.source];
+  const references = slug === "ebay-fee-calculator" || slug === "profit-margin-calculator" ? feeReferences : [learning.source];
   return <section className={`tool-guide tool-guide-${depth.style}`} aria-label={`${tool.title} guidance`}>
     <header className="tool-guide-header"><span className="tool-guide-kicker">BEHIND THE RESULT</span><h2>{depth.heading}</h2><p>{depth.context[0]}</p></header>
     <div className="tool-guide-main">

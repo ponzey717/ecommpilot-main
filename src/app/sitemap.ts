@@ -19,7 +19,6 @@ const staticPaths = [
   "/categories",
   "/free-tools",
   "/learn",
-  "/pricing",
   "/about",
   "/contact",
   "/privacy",

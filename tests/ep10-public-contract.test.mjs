@@ -7,28 +7,26 @@ async function source(path) {
 }
 
 test("locked navigation and focused homepage journey remain present", async () => {
-  const [header, account, home] = await Promise.all([
+  const [header, home] = await Promise.all([
     source("src/components/site/header.tsx"),
-    source("src/components/site/account-control.tsx"),
     source("src/app/page.tsx"),
   ]);
   for (const label of [
     "Winning Products",
     "Free Tools",
     "How It Works",
-    "Pricing",
     "Seller Academy",
   ]) assert.ok(header.includes(label), label);
-  assert.ok(header.includes("AccountControl"));
-  assert.ok(account.includes("Login"));
-  assert.ok(account.includes("Get Started Free"));
+  // Memberships are paused: no member login, pricing or sign-up controls in the public header.
+  assert.equal(header.includes("AccountControl"), false);
+  assert.equal(header.includes("routes.pricing"), false);
   assert.ok(header.includes("routes.trending"));
   assert.ok(home.includes("Stop Searching."));
   assert.ok(home.includes("Start Listing Winning eBay Products."));
   assert.ok(home.includes("Browse winning products"));
   assert.ok(home.includes("From discovery to decision."));
   assert.ok(home.includes("All free tools"));
-  assert.ok(home.includes("Research at your pace."));
+  assert.equal(home.includes("Research at your pace."), false);
   assert.ok(home.includes("CatalogProductGrid"));
   assert.equal(home.includes("invented sales"), false);
   const shell = await source("src/components/site/page-shell.tsx");
@@ -320,8 +318,8 @@ test("documented public and app URL environment variables drive runtime links", 
 
   assert.ok(site.includes("process.env.NEXT_PUBLIC_SITE_URL"));
   assert.ok(site.includes("process.env.NEXT_PUBLIC_APP_URL"));
-  assert.ok(routes.includes("${siteConfig.appUrl}/login"));
-  assert.ok(routes.includes('join: "/get-started"'));
+  assert.equal(routes.includes("${siteConfig.appUrl}/login"), false);
+  assert.equal(routes.includes('join: "/get-started"'), false);
   assert.equal(routes.includes("${siteConfig.appUrl}/register"), false);
   assert.ok(routes.includes("${siteConfig.appUrl}/support"));
   assert.ok(routes.includes("${siteConfig.appUrl}/data-deletion"));
@@ -331,29 +329,24 @@ test("documented public and app URL environment variables drive runtime links", 
   }
 
   assert.ok(contact.includes("routes.support"));
-  assert.ok(contact.includes("routes.join"));
+  assert.equal(contact.includes("routes.join"), false);
   assert.ok(privacy.includes("routes.support"));
   assert.ok(terms.includes("routes.support"));
   assert.ok(deletion.includes("routes.support"));
-  assert.ok(product.includes("routes.join"));
+  assert.equal(product.includes("routes.join"), false);
 });
 
-test("pricing keeps every plan action truthful and plan-aware while registration is closed", async () => {
-  const [pricing, getStarted] = await Promise.all([
-    source("src/app/pricing/page.tsx"),
-    source("src/app/get-started/page.tsx"),
+test("paused membership pages redirect temporarily and leave the sitemap", async () => {
+  const [config, sitemap] = await Promise.all([
+    source("next.config.ts"),
+    source("src/app/sitemap.ts"),
   ]);
-
-  for (const action of ["Get Started Free", "Choose Pro", "Choose Premium"]) {
-    assert.ok(pricing.includes(action), action);
+  for (const path of ["/pricing", "/get-started"]) {
+    assert.ok(config.includes(`source: "${path}", destination: "/free-tools", permanent: false`), path);
+    assert.equal(sitemap.includes(`"${path}"`), false, path);
   }
-  for (const plan of ["free", "pro", "premium"]) {
-    assert.ok(pricing.includes(`id: "${plan}"`), plan);
-  }
-  assert.ok(pricing.includes("?plan=${plan.id}"));
-  assert.ok(getStarted.includes("does not grant paid access"));
-  assert.ok(getStarted.includes("We recorded no account or entitlement"));
-  assert.equal(getStarted.includes("/register"), false);
+  await assert.rejects(source("src/app/pricing/page.tsx"));
+  await assert.rejects(source("src/app/get-started/page.tsx"));
 });
 
 

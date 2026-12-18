@@ -5,7 +5,7 @@ import { chromium } from "playwright";
 // Run against a read-only checkout of the pre-change commit.
 const origin = process.env.TOOL_QA_ORIGIN ?? "http://localhost:3117";
 const output = process.env.TOOL_QA_OUTPUT ?? "docs/visual-evidence/tool-premium-review/before";
-const slugs = ["ebay-fee-estimator", "profit-margin-calculator", "title-length-checker", "ebay-break-even-calculator", "ebay-promoted-listings-calculator", "ebay-best-offer-calculator", "ebay-shipping-profit-calculator", "ebay-sell-through-rate-calculator", "ebay-image-resizer", "ebay-html-description-cleaner"];
+const slugs = ["ebay-fee-calculator", "profit-margin-calculator", "title-length-checker", "ebay-break-even-calculator", "ebay-promoted-listings-calculator", "ebay-best-offer-calculator", "ebay-shipping-profit-calculator", "ebay-sell-through-rate-calculator", "ebay-image-resizer", "ebay-html-description-cleaner"];
 const browser = await chromium.launch({ headless: true });
 for (const width of [390, 1440]) {
   const context = await browser.newContext({ viewport: { width, height: 900 }, deviceScaleFactor: 1 });

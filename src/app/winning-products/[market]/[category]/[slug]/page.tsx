@@ -318,16 +318,16 @@ export default async function ProductPage({ params }: PageProps) {
 
               <div className="mt-6 rounded-2xl border border-[var(--border)] bg-white p-4">
                 <p className="text-sm font-extrabold text-[var(--navy)]">
-                  Want the exact supplier and listing-ready workflow?
+                  Check the numbers yourself
                 </p>
                 <p className="mt-2 text-xs leading-5 text-[var(--muted)]">
-                  Member access is filtered server-side. Private supplier URLs, protected costs, competitor links and internal evidence are never exposed by the public page.
+                  Run this product through our free fee and profit calculators. Private supplier URLs, protected costs, competitor links and internal evidence are never exposed by the public page.
                 </p>
                 <Link
-                  href={routes.join}
+                  href={routes.freeTools}
                   className="button button-primary mt-4"
                 >
-                  Get Started Free
+                  Use Free Tools
                 </Link>
               </div>
             </aside>

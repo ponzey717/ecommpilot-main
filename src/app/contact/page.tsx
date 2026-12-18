@@ -33,12 +33,12 @@ export default function ContactPage() {
           </article>
           <article className="feature-card">
             <p className="eyebrow">New to eCommPilot</p>
-            <h2 className="mt-3 text-2xl font-extrabold text-[var(--navy)]">Start with a free account</h2>
+            <h2 className="mt-3 text-2xl font-extrabold text-[var(--navy)]">Start with the free tools</h2>
             <p className="mt-4 text-sm leading-7 text-[var(--muted)]">
-              Create a free account to explore the member experience. For account, integration or privacy support, use the current app support guidance and never send passwords, API keys or OAuth tokens in ordinary support messages.
+              The calculators and guides are free and need no account. For account, integration or privacy support, use the current app support guidance and never send passwords, API keys or OAuth tokens in ordinary support messages.
             </p>
-            <Link href={routes.join} className="button button-secondary mt-6">
-              Get Started Free
+            <Link href={routes.freeTools} className="button button-secondary mt-6">
+              Explore Free Tools
             </Link>
           </article>
         </div>

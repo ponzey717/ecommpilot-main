@@ -20,7 +20,6 @@ export function SiteFooter() {
             <Link href={routes.trending}>What&apos;s Trending</Link>
             <Link href={routes.markets}>Markets</Link>
             <Link href={routes.categories}>Categories</Link>
-            <Link href={routes.pricing}>Pricing</Link>
           </div>
         </div>
         <div>
@@ -28,7 +27,6 @@ export function SiteFooter() {
           <div className="mt-4 grid gap-3 text-sm text-[var(--muted)]">
             <Link href={routes.freeTools}>Free eBay Tools</Link>
             <Link href={routes.learn}>Seller Academy</Link>
-            <Link href={routes.login}>Member Login</Link>
           </div>
         </div>
         <div>
@@ -45,7 +43,7 @@ export function SiteFooter() {
       <div className="border-t border-[var(--border)]">
         <div className="site-container flex flex-col gap-2 py-5 text-xs text-[var(--muted)] sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 eCommPilot. All rights reserved.</p>
-          <p>Published metrics are shown from current verified evidence where available.</p>
+          <p>eCommPilot is an independent site and is not affiliated with, endorsed by or sponsored by eBay Inc. Some links may be affiliate links; we may earn a commission at no extra cost to you.</p>
         </div>
       </div>
     </footer>
