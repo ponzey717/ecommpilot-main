@@ -65,7 +65,7 @@ export function ArticleToc({ entries }: { entries: readonly Entry[] }) {
 
   return <>
     <aside aria-label="Article contents" className="article-toc-desktop">
-      <div className="guide-nav-head"><span className="guide-nav-kicker">YOUR READING PATH</span><strong>In this guide</strong><p>{chapters.length} practical chapters</p></div>
+      <div className="guide-nav-head"><strong>In this guide</strong></div>
       <div className="guide-progress" role="progressbar" aria-label="Reading progress" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}><span style={{ width: `${progress}%` }} /></div>
       <nav aria-label="Article chapters" className="guide-nav-list">{links()}</nav>
       <a className="guide-nav-back" href="#article-top">↑ Back to top</a>
@@ -73,7 +73,7 @@ export function ArticleToc({ entries }: { entries: readonly Entry[] }) {
     <button ref={button} type="button" className="article-toc-trigger" aria-label="Open article contents" aria-expanded={open} aria-controls="article-toc-drawer" onClick={() => setOpen(true)}><span aria-hidden="true">☷</span><span>Chapters</span><span className="toc-trigger-progress">{progress}%</span></button>
     {open && <div className="article-toc-overlay" onMouseDown={(event) => { if (event.target === event.currentTarget) { setOpen(false); button.current?.focus(); } }}>
       <div ref={drawer} id="article-toc-drawer" role="dialog" aria-modal="true" aria-label="Article contents" className="article-toc-drawer">
-        <div className="guide-drawer-head"><div><span className="guide-nav-kicker">YOUR READING PATH</span><strong>In this guide</strong></div><button type="button" aria-label="Close article contents" onClick={() => { setOpen(false); button.current?.focus(); }}>✕</button></div>
+        <div className="guide-drawer-head"><div><strong>In this guide</strong></div><button type="button" aria-label="Close article contents" onClick={() => { setOpen(false); button.current?.focus(); }}>✕</button></div>
         <div className="guide-progress" role="progressbar" aria-label="Reading progress" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}><span style={{ width: `${progress}%` }} /></div>
         <nav aria-label="Mobile article chapters" className="guide-nav-list">{links(true)}</nav>
       </div>

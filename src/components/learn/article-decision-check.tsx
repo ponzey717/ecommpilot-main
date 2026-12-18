@@ -1,5 +1,6 @@
-import type { AcademyTopic } from "@/content/growth-guides";
 "use client";
+
+import type { AcademyTopic } from "@/content/growth-guides";
 
 import { useState } from "react";
 
