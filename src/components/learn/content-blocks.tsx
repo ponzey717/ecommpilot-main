@@ -1,3 +1,4 @@
+import type { AcademyTopic } from "@/content/growth-guides";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -27,7 +28,7 @@ export function RelatedLinks({ title, links }: { title: string; links: readonly 
 export function ProcessFlow({ title, stages }: { title: string; stages: readonly string[] }) {
   return <figure className="article-process"><div className="article-process-head"><span className="article-kicker">THE METHOD</span><figcaption>{title}</figcaption><p>Follow the evidence from the original item to a decision you can explain.</p></div><ol className="article-process-grid">{stages.map((stage, index) => <li key={stage}><span className="article-process-index">{String(index + 1).padStart(2, "0")}</span><strong>{stage}</strong><span className="article-process-arrow" aria-hidden="true">↗</span></li>)}</ol></figure>;
 }
-export function ArticleVisual({ topic, stages }: { topic: "Research" | "Suppliers" | "Economics" | "Listings" | "Operations"; stages?: readonly string[] }) {
+export function ArticleVisual({ topic, stages }: { topic: AcademyTopic; stages?: readonly string[] }) {
   const supplier = topic === "Suppliers";
   const listings = topic === "Listings";
   const economics = topic === "Economics";
