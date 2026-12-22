@@ -4,7 +4,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const guide: GrowthGuide = {
   slug: "ebay-store-subscription-uk",
   title: "eBay Store Subscription UK: Plans, Prices and Is It Worth It?",
-  description: "eBay store subscription UK guide: Basic £27, Featured £77 and Anchor £437 compared, what each includes, break-even maths and how to choose the right Shop plan.",
+  description: "eBay store subscription UK guide: Basic £27, Featured £77 and Anchor £437 compared, what each includes, break-even maths and how to pick the right Shop plan.",
   primaryKeyword: "ebay store subscription uk",
   region: "United Kingdom",
   status: "published",
