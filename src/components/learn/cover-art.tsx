@@ -1,4 +1,6 @@
+/* eslint-disable @next/next/no-img-element */
 import type { AcademyTopic } from "@/content/growth-guides";
+import { coverPath, coverSlugs } from "@/content/covers";
 
 // Cover art is drawn in SVG so every guide has a picture without hosted images.
 const palettes: Record<AcademyTopic, { from: string; to: string; accent: string }> = {
@@ -90,7 +92,10 @@ function Scene({ topic, accent }: { topic: AcademyTopic; accent: string }) {
   }
 }
 
-export function CoverArt({ topic, className = "", title }: { topic: AcademyTopic; className?: string; title?: string }) {
+export function CoverArt({ topic, className = "", title, slug }: { topic: AcademyTopic; className?: string; title?: string; slug?: string }) {
+  if (slug && coverSlugs.has(slug)) {
+    return <img className={className} src={coverPath(slug)} alt={title ?? ""} width={1600} height={900} loading="lazy" style={{ objectFit: "cover" }} />;
+  }
   const palette = palettes[topic] ?? palettes.Research;
   const id = `cv-${topic.replace(/\W/g, "").toLowerCase()}`;
   return (

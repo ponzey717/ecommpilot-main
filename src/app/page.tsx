@@ -109,7 +109,7 @@ export default async function Home() {
             <div className="ac-cards">
               {guides.map((guide) => (
                 <Link key={guide.slug} href={`/learn/${guide.slug}`} className="ac-card">
-                  <CoverArt topic={guide.topic} className="ac-card-art" />
+                  <CoverArt topic={guide.topic} slug={guide.slug} className="ac-card-art" />
                   <div className="ac-card-body"><span className="ac-tag">{topicLabel(guide.topic)}</span><h3>{guide.title}</h3><p>{guide.description}</p><span className="ac-meta">{guide.readingMinutes} min read</span></div>
                 </Link>
               ))}

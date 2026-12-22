@@ -7,6 +7,7 @@ import { PageShell } from "@/components/site/page-shell";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, articleSchema } from "@/lib/seo/schema";
 import { buildMetadata } from "@/lib/seo/metadata";
+import { coverPath, coverSlugs } from "@/content/covers";
 import { getPreviewAcademyGuide, getPublishedAcademyGuide, getPublishedAcademyGuides } from "@/lib/api/seller-academy";
 import { ArticleToc } from "@/components/learn/article-toc";
 import { ArticleDecisionCheck } from "@/components/learn/article-decision-check";
@@ -33,7 +34,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   }
   const guide = await getPublishedAcademyGuide(slug);
   if (!guide) return buildMetadata({ title: "Article unavailable", path: `/learn/${slug}`, noIndex: true });
-  return buildMetadata({ title: guide.title, description: guide.description, path: `/learn/${slug}` });
+  return buildMetadata({ title: guide.title, description: guide.description, path: `/learn/${slug}`, ...(coverSlugs.has(slug) ? { image: coverPath(slug) } : {}) });
 }
 
 export default async function GrowthGuidePage({ params, searchParams }: Props) {
@@ -57,7 +58,7 @@ export default async function GrowthGuidePage({ params, searchParams }: Props) {
             <p className="ac-article-lead">{guide.lead}</p>
             <p className="ac-article-meta">{guide.readingMinutes} min read · Updated {displayDate(guide.dateModified)} · {guide.region}</p>
           </div>
-          <CoverArt topic={guide.topic} className="ac-article-cover" title={`${topicLabel(guide.topic)} guide cover`} />
+          <CoverArt topic={guide.topic} slug={guide.slug} className="ac-article-cover" title={guide.title} />
         </div>
       </header>
       <div className="site-container ac-article-layout" id="guide-start">
@@ -85,7 +86,7 @@ export default async function GrowthGuidePage({ params, searchParams }: Props) {
           <div className="ac-rail-cta"><strong>Check your numbers</strong><p>Work out what you keep from a sale.</p><Link href="/free-tools/ebay-fee-calculator" className="button button-cyan">Open fee calculator</Link></div>
           {guide.tools.length > 0 ? <div className="ac-rail-block"><h2>Tools for this guide</h2><ul>{guide.tools.map((tool) => <li key={tool.href}><Link href={tool.href}>{tool.label}</Link></li>)}</ul></div> : null}
           <AdSlot size="rectangle" id="article-rail-top" />
-          {related.length > 0 ? <div className="ac-rail-block"><h2>Related guides</h2><ul className="ac-rail-related">{related.map((item) => <li key={item.slug}><Link href={`/learn/${item.slug}`}><CoverArt topic={item.topic} className="ac-rail-thumb" /><span><b>{item.title}</b><small>{item.readingMinutes} min read</small></span></Link></li>)}</ul></div> : null}
+          {related.length > 0 ? <div className="ac-rail-block"><h2>Related guides</h2><ul className="ac-rail-related">{related.map((item) => <li key={item.slug}><Link href={`/learn/${item.slug}`}><CoverArt topic={item.topic} slug={item.slug} className="ac-rail-thumb" /><span><b>{item.title}</b><small>{item.readingMinutes} min read</small></span></Link></li>)}</ul></div> : null}
           <AdSlot size="tall" id="article-rail-sticky" />
         </aside>
       </div>
