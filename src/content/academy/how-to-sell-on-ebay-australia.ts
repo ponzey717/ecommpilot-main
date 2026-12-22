@@ -34,7 +34,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "3. The Seller Hub tabs, one by one",
+      heading: "3. The Seller Hub tabs, one by one", figure: { src: "/images/guides/ebay-seller-hub-menus.png", alt: "The Seller Hub menu bar on eBay Australia with the Orders, Listings, Payments and Research menus open", caption: "The Seller Hub menu bar on eBay Australia, with four menus open. Our own screenshot, December 2026. Your screen may look different by country and account." },
       paragraphs: [
         "Seller Hub is made of tabs. Some are for every seller. A few are only for Pro sellers. Here is the list from eBay's help page and Seller Centre page.",
       ],

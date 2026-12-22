@@ -46,7 +46,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "3. Step one: write down the facts of your item",
+      heading: "3. Step one: write down the facts of your item", figure: { src: "/images/guides/ebay-start-your-listing.png", alt: "eBay Start your listing page with a search box and three steps: share item details, find a match, edit and list", caption: "The Start your listing page on eBay Australia. Type what you are selling, pick a matching item, then edit and list. Our own screenshot, December 2026. Your screen may look different by country and account." },
       paragraphs: [
         "Start with the item, not the title. Open a blank page and list every fact you can prove about the exact product you will send.",
         "Write the product type in plain words. Write the brand if it has one. If it is unbranded, write that down and do not invent a brand. Write the model or part number only if it appears on the product, the box or the maker's page. Write the size, the colour, the material, the pack count and the main features.",
