@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
+import { countries } from "@/config/countries";
 import { liveTools, toolPath } from "@/config/tools";
 import { getPublishedAcademyGuides } from "@/lib/api/seller-academy";
 
@@ -67,11 +68,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const markets = (await getPublicMarketsWithFallback()).filter((market) => market.active);
-  const marketEntries: MetadataRoute.Sitemap = markets.map((market) => ({
-    url: new URL("/winning-products/" + market.slug, siteConfig.url).toString(),
-    changeFrequency: "daily",
-    priority: 0.85,
-  }));
+  const marketEntries: MetadataRoute.Sitemap = [
+    ...markets.map((market) => ({
+      url: new URL("/winning-products/" + market.slug, siteConfig.url).toString(),
+      changeFrequency: "daily" as const,
+      priority: 0.85,
+    })),
+    ...countries.map((c) => ({ url: new URL(`/markets/${c.slug}`, siteConfig.url).toString(), changeFrequency: "weekly" as const, priority: 0.8 })),
+  ];
 
   const categoryGroups = await Promise.all(
     markets.map(async (market) => ({
