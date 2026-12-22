@@ -57,6 +57,7 @@ export const guide: GrowthGuide = {
           ["Reports", "Upload files for listings and orders; download reports", "CSV or XLSX; Pro-only on the Australian site"],
         ],
       },
+      figure: { src: "/images/guides/ebay-seller-hub-menus.png", alt: "The Seller Hub menu bar on eBay Australia with the Orders, Listings, Payments and Research menus open", caption: "The Seller Hub menu bar on eBay Australia, with the Orders, Listings, Payments and Research menus open. Our own screenshot, December 2026. Your menus may differ by country and account." },
     },
     {
       heading: "4. Overview: your daily starting point",
