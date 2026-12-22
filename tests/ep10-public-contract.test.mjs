@@ -24,7 +24,7 @@ test("locked navigation and focused homepage journey remain present", async () =
   assert.ok(home.includes("Everything an eBay seller needs,"));
   assert.ok(home.includes("Calculate my fees"));
   assert.ok(home.includes("What do you want to do?"));
-  assert.ok(home.includes("All free tools"));
+  assert.ok(home.includes("Free tools that do the maths"));
   assert.equal(home.includes("Research at your pace."), false);
   assert.ok(home.includes("CatalogProductGrid"));
   assert.equal(home.includes("invented sales"), false);

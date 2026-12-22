@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { tools, toolPath } from "@/config/tools";
+import { liveTools, toolPath } from "@/config/tools";
 import { getPublishedAcademyGuides } from "@/lib/api/seller-academy";
 
 export const dynamic = "force-dynamic";
@@ -52,7 +52,7 @@ async function publishedProductsForSitemap(maxProducts: number): Promise<PublicP
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const staticEntries: MetadataRoute.Sitemap = [...staticPaths, ...tools.map((tool) => toolPath(tool.slug))].map((path) => ({
+  const staticEntries: MetadataRoute.Sitemap = [...staticPaths, ...liveTools().map((tool) => toolPath(tool.slug))].map((path) => ({
     url: new URL(path, siteConfig.url).toString(),
     changeFrequency:
       path === "/" || path === "/winning-products" || path === "/whats-trending"

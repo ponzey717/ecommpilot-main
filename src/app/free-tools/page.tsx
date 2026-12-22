@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/site/page-hero";
 import { PageShell } from "@/components/site/page-shell";
 import { buildMetadata } from "@/lib/seo/metadata";
-import { tools, toolPath, type ToolCategory } from "@/config/tools";
+import { liveTools, toolPath, type ToolCategory } from "@/config/tools";
 
 export const metadata: Metadata = buildMetadata({
   title: "Free eBay Seller Tools",
@@ -13,7 +13,10 @@ export const metadata: Metadata = buildMetadata({
 
 const categories: ToolCategory[] = ["Profit & Fees", "Pricing & Offers", "Shipping", "Product Demand", "Listings & Images"];
 
+export const dynamic = "force-dynamic";
+
 export default function FreeToolsPage() {
+  const tools = liveTools();
   return (
     <PageShell darkHeader>
       <PageHero
