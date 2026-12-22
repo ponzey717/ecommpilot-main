@@ -56,7 +56,7 @@ export const guide: GrowthGuide = {
         {
           heading: "What this means in practice",
           paragraphs: [
-            "First, the common method of listing an item, waiting for a sale, then ordering the same item from a retail marketplace and shipping it to your buyer matches the practice eBay says is not allowed. AliExpress is a retail marketplace. This is our reading of eBay's wording, not legal advice, and eBay decides how to enforce it. But a business built on that method sits on weak ground.",
+            "First, a very common method is to list an item, wait for a sale, then order it from a marketplace such as AliExpress and have it sent to your buyer. Many sellers work this way. eBay's help page words this practice as not allowed, so you should know where you stand and manage the risk. Keep your listings honest, send tracking quickly and handle returns well. Order a sample first so you know the quality. This is our reading of eBay's wording, not legal advice, and eBay decides how to enforce it.",
             "Second, the safe methods have one thing in common. You hold a real supply relationship, and the stock is yours or comes from a wholesaler who ships under your name. You can say who supplies you, and you can answer for delivery.",
             "Third, you must keep your buyer's details private. Your supplier may use them only to fulfil that order.",
           ],
@@ -320,7 +320,7 @@ export const guide: GrowthGuide = {
       heading: "19. Tools and automation: what to be careful about",
       paragraphs: [
         "Software can help with research, listing and stock checks. It can also push you into a policy problem if it automates the wrong thing.",
-        "Before you pay for any tool, ask what it does. Does it help you find sold evidence? Does it track supplier stock? Or does it order from a retail site after each sale? The last kind runs straight into the practice eBay says is not allowed.",
+        "Before you pay for any tool, ask what it does. Does it help you find sold evidence? Does it track supplier stock? Or does it order from a retail site after each sale? The last kind is popular. It is also the practice eBay's help page words as not allowed, so use it with your eyes open and good records.",
         "Our separate guide on eBay dropshipping software gives a questions list for judging tools. Start with a free calculator and eBay's own research tool before you add a subscription.",
       ],
     },

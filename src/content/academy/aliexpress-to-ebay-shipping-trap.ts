@@ -31,9 +31,9 @@ export const guide: GrowthGuide = {
       paragraphs: [
         "eBay's dropshipping help page lists what is allowed and what is not. Dropshipping from a wholesale supplier is allowed. The page then names one practice that is not allowed: listing an item on eBay, then buying it from another retailer or marketplace that ships it directly to your customer.",
         "eBay Australia's version of the page adds a condition. It says dropshipping is permitted provided you have pre-purchased the stock.",
-        "Now compare that to the method above. AliExpress is a retail marketplace. In the usual method, you list first, then buy from the marketplace after the sale, and the marketplace seller ships to your buyer. That matches the wording of the prohibited practice.",
-        "This is our reading of eBay's words. It is not legal advice, and we do not decide what eBay enforces. But we would not build a business on the opposite reading, and we think you should not either.",
-        "eBay says it may remove listings, issue a warning, restrict your activity or suspend your account when its policies are broken. That is a lot to risk for a small margin.",
+        "Now compare that to the method above. AliExpress is a retail marketplace. In the usual method, you list first, then buy from the marketplace after the sale, and the marketplace seller ships to your buyer. eBay's help page words that practice as not allowed, and plenty of sellers still source this way. The rest of this guide helps you do it with fewer surprises.",
+        "This is our reading of eBay's words. It is not legal advice, and we do not decide what eBay enforces. The choice is yours. If you source from AliExpress, protect yourself: use honest listings, realistic delivery times, quick tracking and a clear returns plan.",
+        "eBay says it may remove listings, issue a warning, restrict your activity or suspend your account when its policies are broken. So it helps to keep your margin healthy enough to absorb a bad month.",
       ],
       subsections: [
         {
