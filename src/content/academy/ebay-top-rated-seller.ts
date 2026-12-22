@@ -87,7 +87,7 @@ export const guide: GrowthGuide = {
       },
     },
     {
-      heading: "4. When eBay checks you, and which orders it counts",
+      heading: "4. When eBay checks you, and which orders it counts", figure: { src: "/images/guides/ebay-seller-hub-performance.png", alt: "Seller Hub Performance summary with sales, selling costs and traffic and a side menu with Seller Level", caption: "The Performance tab in Seller Hub. Seller Level and Service metrics are in the side menu. Our own screenshot, December 2026. Your screen may look different by country and account." },
       paragraphs: [
         "eBay evaluates sellers on the 20th of each month. If you qualify, eBay upgrades you on the 1st of the following month. So there is a gap of about ten days between the check and the change. A good week on the 25th does not help you until the next check.",
         "The orders eBay looks at depend on your volume. If you had more than 400 transactions in the past three months, eBay looks at those three months. If you had 400 or fewer, it looks at the past 12 months.",
