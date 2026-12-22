@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/site/page-hero";
 import { PageShell } from "@/components/site/page-shell";
 import { getPublicMarketsWithFallback } from "@/lib/api/public-catalog";
+import { countries } from "@/config/countries";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -24,6 +25,16 @@ export default async function MarketsPage() {
       />
       <section className="py-14 md:py-18">
         <div className="site-container">
+          <h2 className="mb-4 text-2xl font-extrabold text-[var(--navy)]">Fees, guides and tools by country</h2>
+          <div className="mb-12 grid gap-5 md:grid-cols-4">
+            {countries.map((c) => (
+              <Link key={c.slug} href={`/markets/${c.slug}`} className="feature-card">
+                <span className={`fi ${c.flag}`} aria-hidden="true" />
+                <h3 className="mt-3 text-lg font-extrabold text-[var(--navy)]">{c.name}</h3>
+                <p className="mt-1 text-sm text-[var(--muted)]">{c.site}</p>
+              </Link>
+            ))}
+          </div>
           <div className="grid gap-5 md:grid-cols-3">
             {markets.map((market) => (
               <Link
