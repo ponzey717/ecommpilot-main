@@ -7,9 +7,16 @@ import { CoverArt } from "@/components/learn/cover-art";
 import { routes } from "@/config/routes";
 import { liveTools, toolPath } from "@/config/tools";
 import { topicLabel } from "@/config/academy";
+import { buildMetadata } from "@/lib/seo/metadata";
 import { getPublishedAcademyGuides } from "@/lib/api/seller-academy";
 
 export const dynamic = "force-dynamic";
+
+export const metadata = buildMetadata({
+  title: "eBay Seller Tools: Free Fee, Profit and Break-Even Calculators",
+  description: "Free eBay seller tools: fee, profit and break-even calculators, plain guides and researched product ideas for the US, UK and Australia. No sign-up.",
+  path: "/",
+});
 
 const pathSteps = [
   { title: "Learn the basics", text: "Plain guides from first listing to better margins.", href: routes.learn },
@@ -42,8 +49,8 @@ export default async function Home() {
       <section className="hm-hero">
         <div className="site-container hm-hero-grid">
           <div className="hm-hero-copy">
-            <h1>Everything an eBay seller needs, <span>in one place.</span></h1>
-            <p>Free fee and profit calculators, simple guides and researched product ideas for eBay sellers in the US, UK and Australia. Check the numbers before you list.</p>
+            <h1>Free eBay seller tools, <span>all in one place.</span></h1>
+            <p>Free eBay calculators for fees, profit and break-even, plus simple guides and researched product ideas for eBay sellers in the US, UK and Australia. Check the numbers before you list.</p>
             <div className="hm-hero-actions">
               <Link href="/free-tools/ebay-fee-calculator" className="button button-cyan">Calculate my fees</Link>
               <Link href={routes.learn} className="button button-dark-ghost">Learn to sell</Link>
@@ -128,9 +135,9 @@ export default async function Home() {
       <section className="hm-section hm-section-tint">
         <div className="site-container hm-text">
           <article>
-            <h2>An eBay fee calculator and seller resource built around real numbers</h2>
+            <h2>Free eBay seller tools built around real numbers</h2>
             <p>Selling on eBay is easy to start and hard to price. Between the final value fee, the per-order fee, shipping, tax and your own costs, it is not obvious what a sale really earns. eCommPilot puts the sums in front of you. Pick your marketplace, type your price and costs, and see the fees, your payout and your profit.</p>
-            <h3>Fee and profit calculators for eBay sellers</h3>
+            <h3>Free eBay calculators for fees, profit and returns</h3>
             <p>Our <Link href="/free-tools/ebay-fee-calculator">eBay fee calculator</Link> covers the US, UK and Australia, and more marketplaces, with the official rates and the date we checked them. The <Link href="/free-tools/profit-margin-calculator">eBay profit calculator</Link> adds your item cost and shipping so you see margin and return on cost. The <Link href="/free-tools/ebay-break-even-calculator">break-even calculator</Link> tells you the lowest price that does not lose money.</p>
             <h3>Guides for new and growing eBay sellers</h3>
             <p>The <Link href={routes.learn}>Seller Academy</Link> explains how to sell on eBay in plain words: fees, listings, shipping, returns and finding products. Each guide cites eBay’s own pages and shows the date we checked them, so you can trust the figures and recheck them when rules change.</p>
