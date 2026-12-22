@@ -4,7 +4,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const guide: GrowthGuide = {
   slug: "common-ebay-seller-problems",
   title: "Unpaid Item Case on eBay: What to Do When a Buyer Won't Pay",
-  description: "Unpaid item case ebay explained: the 4-day rule, how to cancel for non-payment, what happens to fees and feedback, and how to fix other common seller problems.",
+  description: "Unpaid item case ebay explained: the 4-day rule, how to cancel for non-payment, what happens to fees and feedback, and how to fix other common seller issues.",
   primaryKeyword: "unpaid item case ebay",
   region: "US and UK (steps checked on eBay.com and eBay.co.uk)",
   status: "published",
