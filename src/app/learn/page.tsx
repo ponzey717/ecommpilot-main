@@ -76,7 +76,7 @@ export default async function LearnPage({ searchParams }: Props) {
 
             {featured ? (
               <Link href={`/learn/${featured.slug}`} className="ac-featured">
-                <CoverArt topic={featured.topic} className="ac-featured-art" />
+                <CoverArt topic={featured.topic} slug={featured.slug} className="ac-featured-art" />
                 <div>
                   <span className="ac-tag">{topicLabel(featured.topic)}</span>
                   <h2>{featured.title}</h2>
@@ -90,7 +90,7 @@ export default async function LearnPage({ searchParams }: Props) {
               <div className="ac-cards">
                 {list.map((guide) => (
                   <Link key={guide.slug} href={`/learn/${guide.slug}`} className="ac-card">
-                    <CoverArt topic={guide.topic} className="ac-card-art" />
+                    <CoverArt topic={guide.topic} slug={guide.slug} className="ac-card-art" />
                     <div className="ac-card-body">
                       <span className="ac-tag">{topicLabel(guide.topic)}</span>
                       <h3>{guide.title}</h3>
