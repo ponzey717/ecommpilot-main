@@ -4,7 +4,7 @@ import { PageShell } from "@/components/site/page-shell";
 import { CoverArt } from "@/components/learn/cover-art";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { academyTopics, topicLabel } from "@/config/academy";
-import { tools, toolPath } from "@/config/tools";
+import { liveTools, toolPath } from "@/config/tools";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { getPublishedAcademyGuides } from "@/lib/api/seller-academy";
 import type { AcademyTopic } from "@/content/growth-guides";
@@ -52,7 +52,7 @@ export default async function LearnPage({ searchParams }: Props) {
           </div>
           <ul className="ac-hero-stats" aria-label="What you will find">
             {guides.length > 0 ? <li><b>{guides.length}</b><span>{guides.length === 1 ? "guide" : "guides"}</span></li> : null}
-            <li><b>{tools.length}</b><span>free tools</span></li>
+            <li><b>{liveTools().length}</b><span>free tools</span></li>
             <li><b>US · UK · AU</b><span>eBay markets</span></li>
           </ul>
         </div>
@@ -130,7 +130,7 @@ export default async function LearnPage({ searchParams }: Props) {
             <div className="ac-side-tools">
               <h2>Free tools</h2>
               <ul>
-                {tools.slice(0, 6).map((tool) => (
+                {liveTools().slice(0, 6).map((tool) => (
                   <li key={tool.slug}><Link href={toolPath(tool.slug)}><span aria-hidden="true">{tool.icon}</span>{tool.title}</Link></li>
                 ))}
               </ul>

@@ -10,6 +10,8 @@ export type Tool = {
   example: string;
   limitation: string;
   related: string[];
+  /** ISO date. Before this date the tool is hidden everywhere (pages, menus, sitemap). */
+  publishAt?: string;
 };
 
 export const tools: Tool[] = [
@@ -25,6 +27,11 @@ export const tools: Tool[] = [
   { slug: "ebay-html-description-cleaner", title: "eBay HTML Description Cleaner", summary: "Remove unsafe or unnecessary markup from a listing draft.", category: "Listings & Images", icon: "</>", how: "Paste draft HTML. An allowlist sanitizer removes scripts, handlers, embeds and unwanted attributes before you copy the cleaned result.", example: "A paragraph with inline styling keeps its text and simple markup while styling and script content are removed.", limitation: "Clean HTML is not a guarantee of eBay policy compliance. Review the final listing in eBay's own editor.", related: ["title-length-checker", "ebay-image-resizer"] },
 ];
 
+/** Tools that are live now. Scheduled tools appear automatically once their publishAt date has passed. */
+export const isToolLive = (tool: Tool, now: number = Date.now()) => !tool.publishAt || Date.parse(tool.publishAt) <= now;
+export const liveTools = (now: number = Date.now()) => tools.filter((tool) => isToolLive(tool, now));
+
 export const newToolSlugs = tools.slice(3).map((tool) => tool.slug);
 export const toolPath = (slug: string) => `/free-tools/${slug}`;
 export const getTool = (slug: string) => tools.find((tool) => tool.slug === slug);
+export const getLiveTool = (slug: string) => liveTools().find((tool) => tool.slug === slug);

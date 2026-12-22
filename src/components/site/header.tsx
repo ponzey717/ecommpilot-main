@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Logo } from "./logo";
 import { routes } from "@/config/routes";
-import { toolPath, tools } from "@/config/tools";
+import { toolPath, liveTools } from "@/config/tools";
 import { NavLink } from "./nav-link";
 
 const nav = [["Start Here", routes.startHere]] as const;
@@ -52,7 +52,7 @@ export function SiteHeader({ dark = false }: { dark?: boolean }) {
                   <NavLink href={routes.freeTools} className="nav-tools-all" activeClassName="is-active">View all tools <span aria-hidden="true">→</span></NavLink>
                 </div>
                 <div className="nav-tools-grid">
-                  {tools.map((tool) => (
+                  {liveTools().map((tool) => (
                     <NavLink key={tool.slug} href={toolPath(tool.slug)} className="nav-tool-link" activeClassName="is-active">
                       <span className="nav-tool-icon" aria-hidden="true">{tool.icon}</span>
                       <span className="nav-tool-copy"><b>{tool.title}</b><small>{tool.category}</small></span>

@@ -10,24 +10,24 @@ import { AdSlot } from "@/components/ads/ad-slot";
 import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
-import { getTool, newToolSlugs, toolPath } from "@/config/tools";
+import { getLiveTool, newToolSlugs, toolPath } from "@/config/tools";
 import { toolSeo } from "@/config/tool-seo";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
 
 type Props = { params: Promise<{ slug: string }> };
-export const dynamicParams = false;
-export function generateStaticParams() { return newToolSlugs.map((slug) => ({ slug })); }
+// Rendered per request so a scheduled tool appears as soon as its publishAt date passes.
+export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const tool = getTool(slug);
+  const tool = getLiveTool(slug);
   if (!tool || !newToolSlugs.includes(slug)) return {};
   return buildMetadata({ title: toolSeo[slug].title, description: toolSeo[slug].description, path: toolPath(slug) });
 }
 
 export default async function ToolPage({ params }: Props) {
   const { slug } = await params;
-  const tool = getTool(slug);
+  const tool = getLiveTool(slug);
   if (!tool || !newToolSlugs.includes(slug)) notFound();
   const path = toolPath(slug);
   return <PageShell darkHeader>

@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { getTool, toolPath, tools } from "@/config/tools";
+import { getTool, toolPath, liveTools } from "@/config/tools";
 import { AdSlot } from "@/components/ads/ad-slot";
 
 // Right column for tool pages: related tools, a guides link, and ad space (off until ads are enabled).
 export function ToolRail({ slug }: { slug: string }) {
+  const live = liveTools();
   const tool = getTool(slug);
-  const related = (tool?.related ?? []).map((item) => getTool(item)).filter((item) => item !== undefined);
-  const others = tools.filter((item) => item.slug !== slug && !related.some((r) => r.slug === item.slug)).slice(0, 3);
+  const related = (tool?.related ?? []).flatMap((item) => live.filter((t) => t.slug === item));
+  const others = live.filter((item) => item.slug !== slug && !related.some((r) => r.slug === item.slug)).slice(0, 3);
   const list = [...related, ...others].slice(0, 5);
   return (
     <aside className="tool-rail" aria-label="Related tools and guides">
