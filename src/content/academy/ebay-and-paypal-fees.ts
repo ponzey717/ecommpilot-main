@@ -34,6 +34,9 @@ export const guide: GrowthGuide = {
         "Then eBay moved to managing payments itself. eBay's own page says sellers no longer pay PayPal processing fees. But the old two-fee idea lives on in search results, in old blog posts and in some calculators. If a tool still asks you for a PayPal rate on an ordinary eBay sale, its model is out of date.",
         "Here is a simple test. Pick one recent order. Compare the fees on your eBay statement with the eBay fee you calculate. If they match without any PayPal line, you have your answer.",
         "We have not stated old PayPal rates in this guide. They would not apply to a current eBay sale, and we could not check them against an official page today.",
+        "There is one more reason the old idea sticks. Buyers still see PayPal at checkout, so sellers assume PayPal must charge them. Buyer-side payment choice and seller-side fees are two different things. A buyer can pick PayPal, a card or another method, and the seller's cost on eBay stays the same eBay fee.",
+        "Another reason is that PayPal still has its own business fees page. It lists rates for people who receive PayPal payments. Those rates are real, but they apply to PayPal merchants. They do not apply to money that eBay pays out to you after a sale on eBay.",
+        "Our advice is simple. If a tool asks for a PayPal rate on an eBay sale, set it to zero and check the answer against your statement. Use PayPal rates only for sales you take outside eBay, and keep those sales in a separate column or sheet.",
       ],
     },
     {
@@ -100,7 +103,27 @@ export const guide: GrowthGuide = {
       },
     },
     {
-      heading: "6. PayPal versus eBay: not a fair comparison",
+      heading: "6. Which fee applies in which situation",
+      paragraphs: [
+        "Sellers get confused because PayPal shows up in different places. This table sorts the usual situations. Use it before you open a calculator.",
+        "The first case is the common one. A buyer finds your eBay listing and pays with PayPal at eBay checkout. eBay manages the payment. You pay the eBay fee. eBay says sellers no longer pay PayPal processing fees.",
+        "The second case is a sale on your own website. The customer pays with PayPal Checkout. PayPal charges you its fee for receiving the payment. eBay is not involved, so no eBay fee applies.",
+        "The third case is an invoice sent to a customer you met on eBay. This is a sale outside eBay. PayPal charges its invoice fee. You may also face an eBay fee on the total sale amount, because eBay's page says the final value fee can be charged on a sale taken outside eBay. It is a bad idea.",
+        "The fourth case is an eBay sale to a buyer in another country. You pay the eBay fee, and the international fee may apply. A currency conversion charge may apply too.",
+      ],
+      table: {
+        caption: "Which fee applies where (US examples; check your own site's pages)",
+        headers: ["Situation", "eBay fee", "PayPal fee", "Other charges to check"],
+        rows: [
+          ["Buyer pays with PayPal at eBay checkout", "Yes", "No separate PayPal fee for the seller", "Ads, upgrades"],
+          ["Customer pays with PayPal Checkout on your own site", "No", "Yes, at PayPal's published rate", "Your site and ad costs"],
+          ["Invoice sent outside eBay to an eBay buyer", "May apply on the total sale", "Yes", "Risk to your eBay account"],
+          ["eBay sale to a buyer abroad", "Yes", "No separate PayPal fee for the seller", "International fee, currency conversion"],
+        ],
+      },
+    },
+    {
+      heading: "7. PayPal versus eBay: not a fair comparison",
       paragraphs: [
         "It is tempting to compare the two fees and decide that PayPal is cheaper. On the same $100 order, PayPal Checkout costs $3.98 and the eBay fee is $14.00. The gap is $10.02.",
         "But the two fees pay for different things. PayPal moves money. eBay brings the buyer, hosts the listing, runs the search, handles buyer protection and manages the payment. If you sell on your own site, you must find the buyer yourself. That cost is real. It shows up as ads, time and tools.",
@@ -127,7 +150,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "7. A worked example: the same $40 sale two ways",
+      heading: "8. A worked example: the same $40 sale two ways",
       paragraphs: [
         "Here is one sale run through both channels. The sale price and the cost are assumptions for illustration. They are not eBay or PayPal figures. We computed every result by script.",
         "You sell an item for a $40 total, with free shipping. Your supplier cost, delivered, is $26.",
@@ -145,7 +168,7 @@ export const guide: GrowthGuide = {
       },
     },
     {
-      heading: "8. Invoices, bank payments and currency conversion",
+      heading: "9. Invoices, bank payments and currency conversion",
       paragraphs: [
         "PayPal's page lists more than checkout. These are the ones sellers ask about most. They apply to payments outside eBay.",
         "Invoicing in the US: PayPal Checkout, Venmo or Guest Checkout is 3.49% plus $0.49. A card, Apple Pay or other third-party wallet is 2.99% plus $0.49. Pay Later is 4.99% plus $0.49. Pay by Bank (ACH) is 1%, capped at $10.00 per transaction.",
@@ -154,7 +177,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "9. What a wrong model costs you in a month",
+      heading: "10. What a wrong model costs you in a month",
       paragraphs: [
         "A wrong fee model does real harm. It makes good products look bad. Here is a month of orders to show it. The order count, price and cost are assumptions for illustration. We computed the results by script.",
         "You sell 100 orders in a month. Each has a $40 total and a delivered supplier cost of $26. The true eBay fee is $5.84 per order, so $584.00 in total. Sales are $4,000.00. Costs are $2,600.00. Profit is 4,000 minus 584 minus 2,600, which is $816.00.",
@@ -174,7 +197,7 @@ export const guide: GrowthGuide = {
       },
     },
     {
-      heading: "10. Do not take eBay sales off eBay",
+      heading: "11. Do not take eBay sales off eBay",
       paragraphs: [
         "Because the PayPal fee looks smaller, some sellers ask buyers to pay them directly. Do not do this. eBay's fee page says that if you buy or sell outside eBay, the final value fee can be charged on the total sale amount, even if the item does not sell on eBay.",
         "You also lose the protection that eBay gives you and your buyer. So the saving is small, the risk is large and eBay can penalise the account.",
@@ -182,7 +205,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "11. How payouts work",
+      heading: "12. How payouts work",
       paragraphs: [
         "Because eBay manages the payment, it also pays you. eBay deducts its fees and any other costs from your funds before payout.",
         "eBay's US pages say funds are available within 2 business days after eBay confirms the buyer's payment. Sellers can choose daily or weekly payouts. The page also says bank payouts go out only on business days and that the bank then usually takes 1 to 3 more business days.",
@@ -191,7 +214,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "12. What this means for UK, Australian and Canadian sellers",
+      heading: "13. What this means for UK, Australian and Canadian sellers",
       paragraphs: [
         "The same idea holds on other sites, but the fees differ. Use the fee page for your own site.",
         "In the UK, eBay's managed payments page says that private sellers no longer pay any transaction fees when an item sells. UK business sellers pay the category fee, the per-order fee and a regulatory operating fee. Our eBay fees UK guide has the rates.",
@@ -201,7 +224,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "13. How to build your own eBay and PayPal fee sheet",
+      heading: "14. How to build your own eBay and PayPal fee sheet",
       paragraphs: [
         "A simple sheet gives you the right answer for any sale. Use one row per order.",
         "Column A: total sale amount. Column B: eBay fee. Column C: PayPal fee, which is zero for eBay sales and is filled in only for sales outside eBay. Column D: item cost. Column E: shipping and packaging cost. Column F: profit.",
@@ -212,7 +235,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "14. A five-minute audit of your statement",
+      heading: "15. A five-minute audit of your statement",
       paragraphs: [
         "Do not rely on this guide, or on any calculator, without checking your own account. This audit takes five minutes and gives you a firm answer.",
         "Step one: open your latest eBay statement or sales report. Pick three orders of different sizes, for example one under $10, one near $50 and one near $200.",
@@ -224,7 +247,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "15. Common mistakes",
+      heading: "16. Common mistakes",
       paragraphs: [
         "These are the errors we see most often when sellers search for an eBay and PayPal fee calculator.",
       ],
@@ -239,7 +262,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "16. A checklist before you price",
+      heading: "17. A checklist before you price",
       paragraphs: [
         "Use this list each time you set a price.",
       ],
@@ -253,7 +276,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "17. Frequently asked questions",
+      heading: "18. Frequently asked questions",
       paragraphs: [
         "Do eBay sellers still pay PayPal fees? Not on normal eBay sales. eBay's managed payments page says sellers no longer pay PayPal processing fees, and buyers can still choose PayPal at checkout. You pay eBay's fees instead.",
         "How do I calculate eBay and PayPal fees together? For an eBay sale, calculate only the eBay fee: the total sale amount times your category rate, plus the per-order fee. Add PayPal's fee only when a customer pays you through PayPal outside eBay.",
