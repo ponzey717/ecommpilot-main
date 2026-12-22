@@ -19,7 +19,7 @@ export const guide: GrowthGuide = {
   processFlow: ["Buyer pays", "Funds processing", "Available for payout", "Payout initiated", "Funds reach your bank"],
   sections: [
     {
-      heading: "1. What an eBay payout is",
+      heading: "1. What an eBay payout is", figure: { src: "/images/guides/ebay-seller-hub-payments-summary.png", alt: "Seller Hub financial summary showing total funds, payouts and charges and payout preferences", caption: "The Payments summary in Seller Hub: total funds, recent activity, payouts and charges. Payout details are hidden. Our own screenshot, December 2026. Your screen may look different by country and account." },
       paragraphs: [
         "When a buyer pays for your item, eBay takes the money first. It then removes its selling fees and any other costs it has charged, such as shipping labels bought through eBay. What is left is your money. Sending that money to your bank account or debit card is called a payout.",
         "So you are not paid the moment the buyer pays. There are always at least three stages. First the money is processing. Next it becomes available for payout. Last, a payout is started and the bank delivers it.",

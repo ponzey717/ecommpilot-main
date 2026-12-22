@@ -15,7 +15,7 @@ export const promotedWorthIt: GrowthGuide = {
       "You do not pay for impressions or clicks in the standard version. You pay a percentage of the sale, and only for sales eBay attributes to the ad. The fee is in addition to your other eBay fees.",
       "eBay says Promoted Listings Standard is available to sellers with an Above Standard or Top Rated seller level and enough account activity. Check Seller Hub for what is open to you.",
     ] },
-    { heading: "2. How eBay Promoted Listings fees are worked out", paragraphs: [
+    { heading: "2. How eBay Promoted Listings fees are worked out", figure: { src: "/images/guides/ebay-seller-hub-active-listings-ads.png", alt: "Seller Hub active listings table with the Promoted Listings column showing ad rate and suggested ad rate", caption: "The Promoted Listings column in Seller Hub shows your ad rate and eBay's suggested ad rate for each listing. Our own screenshot, December 2026. Your screen may look different by country and account." }, paragraphs: [
       "You pick an ad rate for each listing or campaign. When a promoted sale happens, eBay charges that rate on the total sale amount. Sellers' tool pages describe a general strategy rate range from 2% up to 100%, and eBay shows a suggested rate for each listing in its campaign tool.",
       "On the UK site, eBay notes that your local VAT rate may be added to the ad fee. Fees show in your payments tab or on your monthly invoice. Always read the fee detail in your own account, because rates and rules change.",
     ] },

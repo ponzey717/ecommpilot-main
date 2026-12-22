@@ -51,7 +51,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "3. How to buy and print one label, step by step",
+      heading: "3. How to buy and print one label, step by step", figure: { src: "/images/guides/ebay-seller-hub-orders.png", alt: "Seller Hub Orders page showing Awaiting shipment, with Shipping labels in the side menu", caption: "The Orders area of Seller Hub on eBay Australia. Shipping labels and shipping preferences sit in the side menu. Our own screenshot, December 2026. Your screen may look different by country and account." },
       paragraphs: [
         "These steps follow eBay's own help page for eBay.com. Screens change a little over time, so use the wording on your own screen if it differs.",
         "Step 1. Go to Orders in My eBay or Seller Hub and find the sold item.",
