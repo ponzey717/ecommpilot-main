@@ -65,6 +65,27 @@ export const dropshipProfitGuide: ToolGuide = {
       "Improve the title and photos so you need less ad spend.",
       "Drop products whose profit per month is lowest.",
     ] },
+    { id: "pricing-rules", title: "A simple pricing routine you can repeat", paragraphs: [
+      "Good dropshipping sellers do not guess prices. They follow the same short routine for every product, so the numbers can be compared.",
+      "First, find the normal sold price for the exact item. Second, enter your real supplier price and shipping. Third, add your usual ad rate and a cautious returns share. Fourth, read the profit per sale and the break-even price. Fifth, decide whether the gap between the normal sold price and break-even is wide enough to be worth your time.",
+    ], list: [
+      "Write down your minimum profit per sale before you start. For many sellers this is a fixed amount, not only a percentage.",
+      "Skip any product where the normal sold price is within a few percent of break-even.",
+      "Re-run the numbers when the supplier changes price or shipping.",
+      "Review each live product once a month and end the ones that no longer clear your minimum.",
+    ] },
+    { id: "free-shipping", title: "Free shipping or buyer pays?", paragraphs: [
+      "Most dropshippers fold supplier shipping into the item price and offer free shipping, because buyers tend to favour it. The trade-off is that the eBay fee is then charged on the full amount, which is the same fee base as when shipping is charged separately.",
+      "Try both in the calculator. Enter the shipping charged to the buyer in one run and leave it at zero in the other, adjusting the item price so the buyer's total is the same. You will usually find the profit is almost the same, so choose the layout that converts better for your category.",
+    ] },
+    { id: "markets", title: "US, UK and Australia differ", paragraphs: [
+      "Each marketplace has its own fee rates, fixed fees and tax rules, and the calculator uses the reviewed official figures for each. Switching the marketplace at the top also switches the currency symbol.",
+      "In the UK and Australia, sales tax on your supplier purchase may or may not be reclaimable depending on whether you are registered. If it is not reclaimable, include it in the supplier price or the other cost field. Ask an accountant if you are unsure, because tax rules are outside what a calculator can decide.",
+    ] },
+    { id: "scale", title: "What changes when you grow", paragraphs: [
+      "As volume rises, small percentages become real money. A returns share of 2% on 500 orders a month is ten lost orders. An ad rate of 8% on a $40 product is $3.20 a sale. The calculator multiplies profit by your monthly orders, so you can see how much a one-point change in ad rate or returns is worth over a month.",
+      "It also shows the opposite risk. If your margin is thin, a rise in supplier price of a dollar can remove most of your profit. Keep a note of the last price you checked for each product, and check again before you scale up.",
+    ] },
     { id: "mistakes", title: "Mistakes that make dropshipping profit look better than it is", paragraphs: [
       "The most common is leaving out supplier shipping. The second is ignoring ads and returns. The third is using the item price as the fee base when shipping or tax is part of it. The fourth is using last month's supplier price.",
       "Finally, avoid pricing only to match the lowest competitor. If the lowest price is below your break-even, you cannot match it without losing money.",

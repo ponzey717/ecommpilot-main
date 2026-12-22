@@ -52,6 +52,22 @@ export const returnCostGuide: ToolGuide = {
       "Once you know the cost of returns per order, add it to your costs when you set a price. In the example, returns cost $1.75 per order at 5%. Add that to your landed cost and run the break-even calculator again.",
       "This is not pessimism. It is the difference between a price that looks profitable and a price that is.",
     ] },
+    { id: "dropship-returns", title: "Returns when you dropship", paragraphs: [
+      "Dropshipping makes returns harder. The item usually goes back to the buyer's address, not to you, and the supplier may not accept it. That is why the resell share in this calculator is often low or zero for dropshippers.",
+      "Before you list a product, ask your supplier three questions. Do they accept returns? Who pays the return shipping? How long do refunds take? If the answers are no, expect to take the full loss on every return and set the resell share to zero.",
+    ] },
+    { id: "seller-level", title: "Returns and your seller level", paragraphs: [
+      "eBay measures seller performance, and a high rate of returns or cases can lower your level. A lower level can bring extra fees or less visibility. That cost is not in this calculator, because it depends on your own account, but it is a good reason to take returns seriously even when the direct cost looks small.",
+      "Check your seller dashboard for the metrics eBay shows you, and treat a rising return rate as a warning before it becomes a fee problem.",
+    ] },
+    { id: "compare", title: "Compare two return policies", paragraphs: [
+      "Run the calculator twice. In the first run, enter the return shipping you pay under a free-returns policy. In the second run, set return shipping to zero to represent a policy where the buyer pays. Compare the average profit per order.",
+      "The difference is the most you should be willing to give up in sales to keep the stricter policy. If a free-returns policy lifts your sales by more than that difference, it can pay for itself. If it does not, the stricter policy is safer.",
+    ] },
+    { id: "rate", title: "Measuring your own return rate", paragraphs: [
+      "Use at least three months of orders. Count every order that ended in a refund or return, divide by total orders and enter that percentage. Separate the products if you can, because one problem product can hide behind a good average.",
+      "If a single item has a much higher rate than the rest, run the calculator for that item alone. It will often show that the item loses money on average, which is a clear signal to fix the listing or end it.",
+    ] },
     { id: "mistakes", title: "Mistakes to avoid", paragraphs: [
       "The biggest is counting only the refund. Next is assuming every returned item can be resold. Third is using a guess for the return rate, instead of your own history.",
       "Also avoid ignoring return shipping when you offer free returns, and forgetting that returns can lower your seller level, which can lead to higher fees.",
