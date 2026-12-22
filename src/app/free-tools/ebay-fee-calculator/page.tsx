@@ -3,6 +3,7 @@ import { PageShell } from "@/components/site/page-shell";
 import { EbayFeeEstimator } from "@/components/tools/ep11-calculators";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { ToolRail } from "@/components/tools/tool-rail";
+import { EbayFeeCalculatorLongform } from "@/components/tools/longform/ebay-fee-calculator-longform";
 import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
@@ -38,6 +39,7 @@ export default function Page() {
           <EbayFeeEstimator />
           <AdSlot size="banner" id="tool-under-result" />
           <ToolGuide slug="ebay-fee-calculator" />
+          <EbayFeeCalculatorLongform />
         </div><ToolRail slug="ebay-fee-calculator" />
         </div>
       </section>
