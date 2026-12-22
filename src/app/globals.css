@@ -1363,3 +1363,6 @@ textarea.catalog-input {
 .tool-rail { display:grid; gap:22px; align-content:start; position:sticky; top:20px; }
 @media (max-width:1100px) { .tool-layout { grid-template-columns:1fr; } .tool-rail { position:static; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); } }
 .tool-page-intro nav span, .tool-page-intro nav [aria-current] { color:#fff; }
+.tool-longform { margin-top:32px; }
+.tool-longform-intro { font-size:1.12rem; line-height:1.75; border-left:4px solid var(--blue); padding-left:18px; }
+.tool-longform .faq-list, .tool-longform details { max-width:none; }
