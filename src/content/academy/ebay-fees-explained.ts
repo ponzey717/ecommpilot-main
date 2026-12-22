@@ -50,7 +50,7 @@ export const ebayFeesExplained: GrowthGuide = {
     ] },
     { heading: "6. eBay seller fees in the UK and Australia", paragraphs: [
       "UK fees depend on whether you sell as a private or a business seller. For business sellers, most categories pay a final value fee of 12.9% plus a fixed per-order fee of £0.30 or £0.40, and a regulatory operating fee of 0.35%. International fees on the UK site vary by region.",
-      "In Australia, eligible non-Pro sellers can sell without a final value fee on many sales, and a fixed fee of A$0.30 applies, GST included. International sales add a 3% fee, GST included. Pro sellers have their own tiers. The Below Standard surcharge also exists in Australia.",
+      "In Australia, selling is free for Australia-based sellers without a Pro plan and with up to A$25,000 in sales over the past 12 months. They pay no transaction fees when items sell. Above that, the Pro Starter plan applies, with a 13.4% final value fee in most categories and a A$0.30 fixed fee per order, GST included. International sales add a 3% fee, GST included. Pro sellers have their own tiers. The Below Standard surcharge also exists in Australia.",
       "Rates change. Always check eBay's own fee page for your site, and choose your marketplace in the calculator. If you sell on more than one site, do not copy one site's numbers to another.",
     ] },
     { heading: "7. Why your eBay seller fees may differ from a calculator", paragraphs: [
