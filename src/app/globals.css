@@ -1442,3 +1442,7 @@ textarea.catalog-input {
 .hm-cta h2 { font-size:clamp(1.6rem,3vw,2.4rem); font-weight:850; letter-spacing:-.03em; }
 @media (max-width:1000px) { .hm-hero-grid { grid-template-columns:1fr; } .hm-tools { grid-template-columns:repeat(2,1fr); } .hm-markets { grid-template-columns:1fr; } .hm-text { grid-template-columns:1fr; } .hm-text aside { position:static; } .hm-path { grid-template-columns:1fr; gap:20px; } .hm-path::before { left:20px; right:auto; top:20px; bottom:20px; width:2px; height:auto; } .hm-path a { padding-left:60px; } .hm-path-num { position:absolute; left:0; top:0; margin:0; } }
 @media (max-width:640px) { .hm-tools { grid-template-columns:1fr; } .hm-check-fields { grid-template-columns:1fr 1fr 1fr; gap:8px; } }
+.tool-card .tool-cover-art { border-radius:12px; border:1px solid #dbe5f5; height:auto; }
+.tool-shot { margin:24px 0; }
+.tool-shot img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid #dbe5f5; box-shadow:0 14px 40px rgba(7,26,61,.12); }
+.tool-shot figcaption { margin-top:10px; font-size:.9rem; color:#4b5d7a; }
