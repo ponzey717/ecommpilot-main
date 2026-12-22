@@ -4,15 +4,19 @@ import { ProfitMarginCalculator } from "@/components/tools/ep11-calculators";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { ToolRail } from "@/components/tools/tool-rail";
 import { ToolGuide } from "@/components/tools/tool-guide";
+import { ToolLongform } from "@/components/tools/longform/tool-longform";
+import { toolGuides } from "@/content/tool-guides";
+
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
 import { buildMetadata } from "@/lib/seo/metadata";
+import { toolImagePath } from "@/components/tools/tool-cover";
 import { ToolPageIntro } from "@/components/tools/tool-page-intro";
 import { toolSeo } from "@/config/tool-seo";
 
 const path = "/free-tools/profit-margin-calculator";
 
-export const metadata: Metadata = buildMetadata({ title: toolSeo["profit-margin-calculator"].title, description: toolSeo["profit-margin-calculator"].description, path });
+export const metadata: Metadata = buildMetadata({ title: toolSeo["profit-margin-calculator"].title, description: toolSeo["profit-margin-calculator"].description, path, image: toolImagePath("profit-margin-calculator") });
 
 export default function Page() {
   return (
@@ -38,6 +42,7 @@ export default function Page() {
           <ProfitMarginCalculator />
           <AdSlot size="banner" id="tool-under-result" />
           <ToolGuide slug="profit-margin-calculator" />
+          <ToolLongform slug="profit-margin-calculator" guide={toolGuides["profit-margin-calculator"]} />
         </div><ToolRail slug="profit-margin-calculator" />
         </div>
       </section>

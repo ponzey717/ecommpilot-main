@@ -79,7 +79,7 @@ export default async function Home() {
           <div className="hm-tools">
             {showcase.map((tool) => (
               <Link key={tool.slug} href={toolPath(tool.slug)} className="hm-tool">
-                <ToolCover category={tool.category} title={tool.title} />
+                <ToolCover slug={tool.slug} />
                 <div><h3>{tool.title}</h3><p>{tool.summary}</p></div>
               </Link>
             ))}

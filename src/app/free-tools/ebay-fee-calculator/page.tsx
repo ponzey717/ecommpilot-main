@@ -8,12 +8,13 @@ import { ToolGuide } from "@/components/tools/tool-guide";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, softwareApplicationSchema } from "@/lib/seo/schema";
 import { buildMetadata } from "@/lib/seo/metadata";
+import { toolImagePath } from "@/components/tools/tool-cover";
 import { ToolPageIntro } from "@/components/tools/tool-page-intro";
 import { toolSeo } from "@/config/tool-seo";
 
 const path = "/free-tools/ebay-fee-calculator";
 
-export const metadata: Metadata = buildMetadata({ title: toolSeo["ebay-fee-calculator"].title, description: toolSeo["ebay-fee-calculator"].description, path });
+export const metadata: Metadata = buildMetadata({ title: toolSeo["ebay-fee-calculator"].title, description: toolSeo["ebay-fee-calculator"].description, path, image: toolImagePath("ebay-fee-calculator") });
 
 export default function Page() {
   return (
