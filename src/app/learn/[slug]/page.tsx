@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Link from "next/link";
@@ -11,6 +12,7 @@ import { ArticleToc } from "@/components/learn/article-toc";
 import { ArticleDecisionCheck } from "@/components/learn/article-decision-check";
 import { Callout, ComparisonTable, Faq, ProcessFlow } from "@/components/learn/content-blocks";
 import { CoverArt } from "@/components/learn/cover-art";
+import { QuickFeeCheck } from "@/components/home/quick-fee-check";
 import { AdSlot } from "@/components/ads/ad-slot";
 import { topicLabel } from "@/config/academy";
 
@@ -70,6 +72,8 @@ export default async function GrowthGuidePage({ params, searchParams }: Props) {
             })} /> : section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {section.subsections?.map((subsection, subIndex) => <div key={subsection.heading}><h3 id={`section-${index + 1}-${subIndex + 1}`}>{subsection.heading}</h3>{subsection.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>)}
             {section.table ? <ComparisonTable caption={section.table.caption} headers={section.table.headers} rows={section.table.rows} /> : null}
+            {section.figure ? <figure className="tool-shot"><img src={section.figure.src} alt={section.figure.alt} loading="lazy" decoding="async" /><figcaption>{section.figure.caption}</figcaption></figure> : null}
+            {section.widget === "fee-check" ? <div className="ac-widget"><p className="ac-widget-title">Try it with your numbers</p><QuickFeeCheck /></div> : null}
             {section.bullets ? <ul className="ac-checks">{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul> : null}
           </section>{index === 1 ? <AdSlot size="inline" id="article-in-content" /> : null}{index === 2 ? <ArticleDecisionCheck topic={guide.topic} title={guide.decisionCheckTitle} checks={guide.decisionChecks} /> : null}</Fragment>)}
           <ProcessFlow title={guide.processFlowTitle ?? `${topicLabel(guide.topic)} steps`} stages={guide.processFlow} />
