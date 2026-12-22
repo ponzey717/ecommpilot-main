@@ -11,6 +11,7 @@ import { goodSellThrough } from "./what-is-a-good-ebay-sell-through-rate";
 
 
 
+
 import { guide as g0 } from "./aliexpress-to-ebay-shipping-trap";
 import { guide as g1 } from "./best-ebay-dropshipping-software";
 import { guide as g2 } from "./best-ebay-research-tools";
@@ -30,26 +31,27 @@ import { guide as g15 } from "./ebay-fees-uk";
 import { guide as g16 } from "./ebay-final-value-fees-by-category";
 import { guide as g17 } from "./ebay-international-shipping";
 import { guide as g18 } from "./ebay-payouts";
-import { guide as g19 } from "./ebay-sales-tax";
-import { guide as g20 } from "./ebay-seller-hub-explained";
-import { guide as g21 } from "./ebay-seller-protection";
-import { guide as g22 } from "./ebay-selling-limits";
-import { guide as g23 } from "./ebay-shipping-costs-explained";
-import { guide as g24 } from "./ebay-shipping-labels";
-import { guide as g25 } from "./ebay-store-subscription-uk";
-import { guide as g26 } from "./ebay-store-subscription";
-import { guide as g27 } from "./ebay-top-rated-seller";
-import { guide as g28 } from "./ebay-vat-uk";
-import { guide as g29 } from "./ebay-vero";
-import { guide as g30 } from "./how-to-check-a-product-really-sells-on-ebay";
-import { guide as g31 } from "./how-to-price-for-real-ebay-profit";
-import { guide as g32 } from "./how-to-research-what-to-sell-on-ebay";
-import { guide as g33 } from "./how-to-sell-on-ebay-australia";
-import { guide as g34 } from "./how-to-sell-on-ebay-canada";
-import { guide as g35 } from "./how-to-sell-on-ebay-uk";
-import { guide as g36 } from "./how-to-sell-on-ebay";
-import { guide as g37 } from "./how-to-use-terapeak-free";
-import { guide as g38 } from "./how-to-write-an-ebay-title";
+import { guide as g19 } from "./ebay-reverse-fee-calculator-guide";
+import { guide as g20 } from "./ebay-sales-tax";
+import { guide as g21 } from "./ebay-seller-hub-explained";
+import { guide as g22 } from "./ebay-seller-protection";
+import { guide as g23 } from "./ebay-selling-limits";
+import { guide as g24 } from "./ebay-shipping-costs-explained";
+import { guide as g25 } from "./ebay-shipping-labels";
+import { guide as g26 } from "./ebay-store-subscription-uk";
+import { guide as g27 } from "./ebay-store-subscription";
+import { guide as g28 } from "./ebay-top-rated-seller";
+import { guide as g29 } from "./ebay-vat-uk";
+import { guide as g30 } from "./ebay-vero";
+import { guide as g31 } from "./how-to-check-a-product-really-sells-on-ebay";
+import { guide as g32 } from "./how-to-price-for-real-ebay-profit";
+import { guide as g33 } from "./how-to-research-what-to-sell-on-ebay";
+import { guide as g34 } from "./how-to-sell-on-ebay-australia";
+import { guide as g35 } from "./how-to-sell-on-ebay-canada";
+import { guide as g36 } from "./how-to-sell-on-ebay-uk";
+import { guide as g37 } from "./how-to-sell-on-ebay";
+import { guide as g38 } from "./how-to-use-terapeak-free";
+import { guide as g39 } from "./how-to-write-an-ebay-title";
 
 // Guides written for the public Academy. A guide goes live automatically once its datePublished passes.
 // Schedule: about one every three days. Facts must cite an official source with a checked date.
@@ -68,5 +70,5 @@ const withExtra = (guide: GrowthGuide, extra: GrowthGuide["sections"]): GrowthGu
 export const academyGuides: GrowthGuide[] = [
   withExtra(ebayFeesExplained, feesExtra), withExtra(findSoldItems, soldExtra), withExtra(priceItems, priceExtra), withExtra(dropshipEbay, dropExtra),
   withExtra(promotedWorthIt, promoExtra), withExtra(freeShipping, shipExtra), withExtra(handleBestOffers, offerExtra), withExtra(goodSellThrough, strExtra),
-  g0, g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, g27, g28, g29, g30, g31, g32, g33, g34, g35, g36, g37, g38,
+  g0, g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13, g14, g15, g16, g17, g18, g19, g20, g21, g22, g23, g24, g25, g26, g27, g28, g29, g30, g31, g32, g33, g34, g35, g36, g37, g38, g39,
 ];

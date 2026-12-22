@@ -286,7 +286,27 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "12. How to check the fees on a real order",
+      heading: "12. A month of orders for a business seller",
+      paragraphs: [
+        "One sale is easy to work out. A month of orders shows whether the numbers work. The order count, price and cost below are assumptions for illustration. They are not eBay figures. We computed the results by script, excluding VAT.",
+        "You sell 100 orders in a month in a 10.9% category. Each order has a £25 total, including postage, and costs you £14 for the item and the label. The fee on each order is 10.9% of £25, which is £2.725, plus £0.40, plus 0.35% of £25, which is £0.0875. The total is £3.2125 per order, or £321.25 for the month.",
+        "Sales are £2,500.00. Costs are £1,400.00. Profit is 2,500 minus 321.25 minus 1,400, which is £778.75.",
+        "Now suppose the account is Below Standard for a month. The rate rises by 6 points, to 16.9%. The fee per order is £4.2250 plus £0.40 plus £0.0875, which is £4.7125, or £471.25 for the month. Profit falls to £628.75. The surcharge costs £150.00, which is about 19% of the profit.",
+        "Shop fees add another layer. Say you list 300 items in a month. With no Shop, listing fees are 300 x 30p, which is £90.00. With a Basic Shop at £27 a month, 250 listings are free and the other 50 cost 10p each, which is £5.00, so the total is £32.00. The Shop saves £58.00 in listing fees that month. Check that the same sums work for your own listing numbers.",
+      ],
+      table: {
+        caption: "100 assumed orders of £25 with a £14 cost, in a 10.9% category (excluding VAT, computed by script)",
+        headers: ["Line", "Normal month", "Below Standard month"],
+        rows: [
+          ["Sales", "£2,500.00", "£2,500.00"],
+          ["eBay fees on orders", "£321.25", "£471.25"],
+          ["Item and label costs", "£1,400.00", "£1,400.00"],
+          ["Profit before listing fees and VAT", "£778.75", "£628.75"],
+        ],
+      },
+    },
+    {
+      heading: "13. How to check the fees on a real order",
       paragraphs: [
         "A guide can only give you the rules. Your statement shows what eBay really charged. Do this test once a quarter, and whenever eBay says its fees have changed.",
         "Open your eBay invoice or sales report and pick one order. Write down the sale total, including postage. Find the category rate on eBay's page. Multiply the total by the rate. Add the per-order fee. Add 0.35% of the total for the regulatory operating fee. Compare the answer with the fees on the order.",
@@ -296,7 +316,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "13. Common mistakes",
+      heading: "14. Common mistakes",
       paragraphs: [
         "These are the errors we see most often when sellers estimate UK fees.",
       ],
@@ -312,7 +332,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "14. A checklist before you price a UK listing",
+      heading: "15. A checklist before you price a UK listing",
       paragraphs: [
         "Run through this list for each new product.",
       ],
@@ -328,7 +348,7 @@ export const guide: GrowthGuide = {
       ],
     },
     {
-      heading: "15. Frequently asked questions",
+      heading: "16. Frequently asked questions",
       paragraphs: [
         "How much are eBay fees in the UK? It depends on the seller type. UK private sellers pay no final value fee or regulatory operating fee, except on motors. Business sellers pay a category rate, such as 10.9% for many categories, a fixed fee of £0.30 or £0.40 per order and a 0.35% regulatory operating fee.",
         "Do private sellers pay fees on eBay UK? For most categories, no final value fee, no regulatory operating fee and no per-order fee for UK private sellers. You still pay listing fees beyond your free allowance, which eBay says is 300 listings a month, plus any optional upgrades and the international fee on sales abroad.",
