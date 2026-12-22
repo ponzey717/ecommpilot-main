@@ -60,4 +60,16 @@ export const toolLearning: Record<string, ToolLearning> = {
     mistake: "Sanitized HTML can still contain incorrect claims or missing product details. It is not a policy or compliance checker.",
     faq: [{ question: "Does this preserve scripts and embeds?", answer: "No. The tool removes unsafe or unsupported markup using an allowlist." }, { question: "Does this publish a listing?", answer: "No. It only prepares text for manual review and use." }], source: listingSource,
   },
+  "ebay-dropshipping-profit-calculator": {
+    steps: ["Choose your marketplace and enter the selling price, supplier price and supplier shipping.", "Add an ad rate and a share of orders lost to returns if you use them.", "Read profit per sale, margin, break-even price and profit per month."],
+    mistake: "Leaving out supplier shipping, ad fees or returns makes profit look larger than it is.",
+    faq: [{ question: "Does eBay allow dropshipping?", answer: "eBay allows dropshipping from a wholesale supplier or of items you own. Read eBay's policy before you list." }, { question: "Is my data stored?", answer: "No. The calculation runs in your browser." }],
+    source: { label: "eBay dropshipping policy", href: "https://www.ebay.com/help/selling/posting-items/setting-postage-options/drop-shipping?id=4176" },
+  },
+  "ebay-return-cost-calculator": {
+    steps: ["Enter the selling price, item cost, delivery you paid, fee rate and fixed fee.", "Add your return rate, return shipping and the share of returned items you can resell.", "Read the average profit per order and the return rate that wipes out profit."],
+    mistake: "Counting only the refund and forgetting delivery, return shipping and items you cannot resell.",
+    faq: [{ question: "Does eBay credit fees back on a refund?", answer: "It can vary. Check your statement and eBay's help page, then enter the share you see." }, { question: "Is my data stored?", answer: "No. The calculation runs in your browser." }],
+    source: { label: "eBay selling fees", href: "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822" },
+  },
 };

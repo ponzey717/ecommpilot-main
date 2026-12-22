@@ -8,6 +8,8 @@ import { shippingProfitGuide } from "./ebay-shipping-profit-calculator";
 import { sellThroughGuide } from "./ebay-sell-through-rate-calculator";
 import { imageResizerGuide } from "./ebay-image-resizer";
 import { htmlCleanerGuide } from "./ebay-html-description-cleaner";
+import { dropshipProfitGuide } from "./ebay-dropshipping-profit-calculator";
+import { returnCostGuide } from "./ebay-return-cost-calculator";
 
 // Long-form guides shown under each tool. The fee calculator has its own larger component.
 export const toolGuides: Record<string, ToolGuide> = {
@@ -20,4 +22,6 @@ export const toolGuides: Record<string, ToolGuide> = {
   "ebay-sell-through-rate-calculator": sellThroughGuide,
   "ebay-image-resizer": imageResizerGuide,
   "ebay-html-description-cleaner": htmlCleanerGuide,
+  "ebay-dropshipping-profit-calculator": dropshipProfitGuide,
+  "ebay-return-cost-calculator": returnCostGuide,
 };

@@ -121,4 +121,26 @@ export const toolDepth: Record<string, ToolDepth> = {
     formula: "Allowed readable tags remain; unsupported tags and attributes are removed by the browser sanitizer.",
     decision: "Treat the output as a draft. Correct product details and check the final buyer-facing preview before copying it into a live listing.",
   },
+  "ebay-dropshipping-profit-calculator": {
+    style: "ledger",
+    heading: "Know what one dropshipped sale really earns",
+    context: [
+      "Dropshipping margins are thin, so small costs matter a great deal. This calculator adds eBay fees, supplier price, supplier shipping, an optional ad rate and a share of orders lost to returns, then shows profit per sale, margin, return on cost and profit per month for the marketplace you choose.",
+      "It also finds your break-even price by testing prices until profit reaches zero. That gives you a floor to compare with real sold prices before you list, so you can tell early whether a product leaves enough room once every cost is counted. Re-run it whenever your supplier changes a price.",
+    ],
+    formulaLabel: "Profit per sale",
+    formula: "Order total − eBay fees − ad fee − supplier price − supplier shipping − other cost − returns allowance",
+    decision: "If profit per sale is below your minimum, raise the price, lower the cost or skip the product.",
+  },
+  "ebay-return-cost-calculator": {
+    style: "decision",
+    heading: "See what returns really cost",
+    context: [
+      "A return costs more than the refund. You may have paid delivery out, you may pay return shipping, and you may not be able to resell the item at full price. This calculator turns all of those costs into one loss figure for each returned order, so the true price of a return is visible before it happens.",
+      "It then blends kept and returned orders at your return rate to show your average profit per order, and the return rate at which that profit falls to zero, so you can judge how much return risk a product can carry. Use your own return history for the rate whenever you have it.",
+    ],
+    formulaLabel: "Average profit per order",
+    formula: "(1 − return rate) × profit on a kept order − return rate × loss on a returned order",
+    decision: "If your real return rate is near the break-even rate, fix returns before you add more stock.",
+  },
 };
