@@ -1,21 +1,21 @@
 import type { GrowthGuide } from "@/content/growth-guides";
 
 export const promotedWorthIt: GrowthGuide = {
-  slug: "are-ebay-promoted-listings-worth-it", title: "Are eBay Promoted Listings Worth It? A Profit-First Way to Decide",
-  description: "How Promoted Listings fees work, what an ad rate does to profit, how to find your break-even ad rate and when ads are likely to pay off.",
-  primaryKeyword: "are ebay promoted listings worth it", region: "US, UK and Australia", status: "published", datePublished: "2027-01-04T06:00:00Z", dateModified: "2026-12-22",
-  topic: "Fees", readingMinutes: 12,
-  lead: "Promoted Listings can add sales, but every promoted sale carries an extra fee. Whether it is worth it depends on your margin and on one hard question: would the sale have happened without the ad?",
-  introSummary: "Promoted Listings is a cost-per-sale ad. You choose an ad rate and pay it only on sales that came through the ad, on top of normal fees. On a $40 sale earning $12.16 before ads, a 10% ad rate costs $4.00 and leaves $8.16. The most you could pay before that sale loses money is 30.4%.",
+  slug: "are-ebay-promoted-listings-worth-it", title: "eBay Promoted Listings: Are They Worth It? Rates and Profit",
+  description: "eBay Promoted Listings explained: how ad fees work, General vs Priority ads, your break-even ad rate and when ads pay off, with worked profit examples.",
+  primaryKeyword: "ebay promoted listings", region: "US, UK and Australia", status: "published", datePublished: "2027-01-04T06:00:00Z", dateModified: "2026-12-22",
+  topic: "Fees", readingMinutes: 18,
+  lead: "eBay Promoted Listings can add sales, but every promoted sale carries an extra fee. Whether it is worth it depends on your margin and on one hard question: would the sale have happened without the ad?",
+  introSummary: "eBay Promoted Listings (General strategy) is a cost-per-sale ad. You choose an ad rate and pay it only on sales that came through the ad, on top of normal fees. On a $40 sale earning $12.16 before ads, a 10% ad rate costs $4.00 and leaves $8.16. The most you could pay before that sale loses money is 30.4%.",
   processFlowTitle: "Deciding on an ad rate",
   processFlow: ["Profit before ads", "Break-even rate", "Set a ceiling", "Compare to suggested rate", "Test", "Review monthly"],
   sections: [
-    { heading: "1. What Promoted Listings are", paragraphs: [
+    { heading: "1. What eBay Promoted Listings are", paragraphs: [
       "Promoted Listings is eBay's paid advertising for sellers. You pay to show your listing in more places and in higher positions, such as search results and sponsored sections on other item pages. eBay describes the standard version as a cost-per-sale tool: you choose an ad rate and pay it only when a buyer clicks your promoted listing and then buys.",
       "You do not pay for impressions or clicks in the standard version. You pay a percentage of the sale, and only for sales eBay attributes to the ad. The fee is in addition to your other eBay fees.",
       "eBay says Promoted Listings Standard is available to sellers with an Above Standard or Top Rated seller level and enough account activity. Check Seller Hub for what is open to you.",
     ] },
-    { heading: "2. How the ad fee is worked out", paragraphs: [
+    { heading: "2. How eBay Promoted Listings fees are worked out", paragraphs: [
       "You pick an ad rate for each listing or campaign. When a promoted sale happens, eBay charges that rate on the total sale amount. Sellers' tool pages describe a general strategy rate range from 2% up to 100%, and eBay shows a suggested rate for each listing in its campaign tool.",
       "On the UK site, eBay notes that your local VAT rate may be added to the ad fee. Fees show in your payments tab or on your monthly invoice. Always read the fee detail in your own account, because rates and rules change.",
     ] },
@@ -56,11 +56,18 @@ export const promotedWorthIt: GrowthGuide = {
       "Is the ad fee on top of final value fees? Yes. It is additional to other eBay listing and selling fees.",
       "What ad rate should I choose? Use the break-even rate as a ceiling and choose a lower rate that leaves a profit you accept.",
       "Does VAT apply to the ad fee? On eBay UK, eBay says VAT may be added. Check your invoice.",
+      "How long does a click count for? Under the General strategy, eBay's help page says 30 days from a click on your ad.",
+      "Do I pay if a buyer clicks my ad several times? No. eBay says you are charged once per sale, not per click.",
+      "What is the difference between General and Priority? General charges a percentage of the sale only when it sells. Priority charges per valid click, whether or not the item sells.",
+      "What is a good ROAS? There is no single answer, because ROAS ignores your product cost. Turn sales into profit first, using your margin before ads.",
     ] },
   ],
   tools: [{ label: "Promoted Listings calculator", href: "/free-tools/ebay-promoted-listings-calculator" }, { label: "Profit calculator", href: "/free-tools/profit-margin-calculator" }, { label: "Break-even calculator", href: "/free-tools/ebay-break-even-calculator" }],
   sources: [
     { label: "eBay: Promoted Listings Standard", url: "https://www.ebay.com/help/selling/listings/promoted-listings-overview/promoted-listings-standard?id=4164", checkedAt: "2026-12-22" },
+    { label: "eBay: Promoted Listings Priority strategy", url: "https://www.ebay.com/help/selling/listings/promoted-listings-overview/promoted-listings-advanced?id=5295", checkedAt: "2026-12-22" },
+    { label: "eBay: adding Best Offer (Promoted Listings fee on accepted offers)", url: "https://www.ebay.com/help/selling/listings/selling-buy-now/adding-best-offer-listing?id=4144", checkedAt: "2026-12-22" },
+    { label: "eBay: selling fees", url: "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822", checkedAt: "2026-12-22" },
     { label: "eBay UK: Promoted Listings FAQs", url: "https://pages.ebay.co.uk/promote-your-listings/faq/b2c", checkedAt: "2026-12-22" },
     { label: "eBay Community: suggested ad rate deep dive", url: "https://community.ebay.com/forum/announcements-57928/topic/promote-with-confidence-a-deep-dive-into-suggested-ad-rate-8968/", checkedAt: "2026-12-22" },
   ],

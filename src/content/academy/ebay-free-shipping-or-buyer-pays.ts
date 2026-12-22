@@ -1,16 +1,16 @@
 import type { GrowthGuide } from "@/content/growth-guides";
 
 export const freeShipping: GrowthGuide = {
-  slug: "ebay-free-shipping-or-buyer-pays", title: "eBay Free Shipping or Buyer Pays? How to Choose With Real Numbers",
-  description: "Does free shipping cost you more on eBay? A clear comparison of free shipping, buyer-paid shipping and calculated shipping, with worked examples.",
-  primaryKeyword: "ebay free shipping", region: "US, UK and Australia", status: "published", datePublished: "2027-01-07T06:00:00Z", dateModified: "2026-12-22",
-  topic: "Operations", readingMinutes: 11,
-  lead: "Free shipping is not free for you. You pay for delivery either way. The real choice is how you show the price to the buyer, and whether you raise it enough to cover delivery.",
-  introSummary: "If the total the buyer pays is the same, your profit is the same, because eBay's fee is on the total sale amount. Free shipping only costs you when you do not raise the item price to cover delivery. Buyers often prefer free shipping, so many sellers fold delivery into the price.",
+  slug: "ebay-free-shipping-or-buyer-pays", title: "eBay Shipping Calculator: Free Shipping or Buyer Pays?",
+  description: "Use an eBay shipping calculator the right way: set free, flat or calculated shipping, price in delivery cost and see your real profit with worked examples.",
+  primaryKeyword: "ebay shipping calculator", region: "US, UK and Australia", status: "published", datePublished: "2027-01-07T06:00:00Z", dateModified: "2026-12-22",
+  topic: "Operations", readingMinutes: 17,
+  lead: "An eBay shipping calculator tells you what delivery costs. It does not tell you what you keep. Free shipping is not free for you. You pay for delivery either way. The real choice is how you show the price to the buyer, and whether you raise it enough to cover delivery.",
+  introSummary: "An eBay shipping calculator gives you the delivery cost; a profit check turns it into a price. If the total the buyer pays is the same, your profit is the same, because eBay's fee is on the total sale amount. Free shipping only costs you when you do not raise the item price to cover delivery. Buyers often prefer free shipping, so many sellers fold delivery into the price.",
   processFlowTitle: "Choosing a shipping setup",
   processFlow: ["Delivery cost", "Item cost", "Target total", "Compare setups", "Check buyers", "Test"],
   sections: [
-    { heading: "1. The three shipping setups", paragraphs: [
+    { heading: "1. The three shipping setups and where an eBay shipping calculator fits", paragraphs: [
       "You can set shipping in three ways. Free shipping means the buyer pays one price and you cover delivery. Flat-rate shipping means you charge a fixed amount, whatever the destination. Calculated shipping means eBay works out a price for each buyer based on the parcel and the buyer's location.",
       "Each has a place. The aim of this guide is to help you pick with numbers instead of habit.",
     ] },
@@ -46,12 +46,18 @@ export const freeShipping: GrowthGuide = {
       "Does eBay charge a fee on shipping? eBay says the final value fee is a percentage of the total sale amount, which includes shipping you charge.",
       "How do I price for free shipping? Add your delivery cost to the price you would otherwise charge, then check profit in the calculator.",
       "What if delivery cost depends on location? Consider calculated shipping so each buyer pays the real cost.",
+      "Is there an eBay shipping calculator for sellers? Yes. eBay's help page says sellers can use the public shipping calculator before listing to estimate costs to different locations, and the listing form has a calculated shipping option.",
+      "How do I set up calculated shipping? In the listing's Shipping section choose Calculated, enter package type, size and weight, then your ZIP code and any handling fee, and pick the services to offer.",
+      "How much should I charge for shipping on eBay? Charge your real delivery cost, then add 1.16 times any increase in that cost to the order total, because eBay's fee also applies to shipping you collect.",
+      "Does a handling fee count toward the final value fee? eBay's fee page says the total amount of the sale includes handling charges and shipping collected from the buyer, so yes.",
     ] },
   ],
   tools: [{ label: "Shipping profit calculator", href: "/free-tools/ebay-shipping-profit-calculator" }, { label: "Profit calculator", href: "/free-tools/profit-margin-calculator" }, { label: "Fee calculator", href: "/free-tools/ebay-fee-calculator" }],
   sources: [
     { label: "eBay Seller Center: preparing your shipment", url: "https://www.ebay.com/sellercenter/shipping/preparing-your-shipment", checkedAt: "2026-12-22" },
     { label: "eBay: postage rates", url: "https://www.ebay.com/help/selling/posting-items/postage-rates?id=4087", checkedAt: "2026-12-22" },
+    { label: "eBay: using the shipping calculator", url: "https://www.ebay.com/help/selling/posting-items/postage-rates/shipping-calculator?id=4178", checkedAt: "2026-12-22" },
+    { label: "eBay: selling fees", url: "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822", checkedAt: "2026-12-22" },
     { label: "SaleHoo: free shipping on eBay", url: "https://www.salehoo.com/learn/reduce-shipping-costs", checkedAt: "2026-12-22" },
   ],
   screenshotRequirements: [],
