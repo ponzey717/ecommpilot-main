@@ -5,13 +5,13 @@ import { useMemo, useState } from "react";
 import { calculateOfficialEbayFees, type OfficialFeeInput } from "@/lib/tools/ebay-fees";
 
 // A small, real calculator for the homepage. It uses the same official-rate rules as the full fee calculator.
-const markets = {
+export const markets = {
   US: { label: "US", flag: "fi-us", symbol: "$", note: "eBay.com, most categories, no Store", input: { market: "US", persona: "standard", category: "most" } },
   UK: { label: "UK", flag: "fi-gb", symbol: "£", note: "eBay UK, business seller, everything else", input: { market: "UK", persona: "uk-business", category: "everything" } },
   AU: { label: "AU", flag: "fi-au", symbol: "A$", note: "eBay Australia, Pro Starter, general categories", input: { market: "AU", persona: "au-pro-starter", category: "tier2" } },
 } as const satisfies Record<string, { label: string; flag: string; symbol: string; note: string; input: Pick<OfficialFeeInput, "market" | "persona" | "category"> }>;
 
-type MarketKey = keyof typeof markets;
+export type MarketKey = keyof typeof markets;
 const money = (value: number, symbol: string) => `${value < 0 ? "−" : ""}${symbol}${Math.abs(value).toFixed(2)}`;
 const toNumber = (value: string) => { const n = Number(value); return Number.isFinite(n) && n >= 0 ? n : 0; };
 

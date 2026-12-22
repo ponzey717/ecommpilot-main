@@ -7,8 +7,8 @@ import { toolLearning } from "../src/config/tool-learning.ts";
 import { toolResultHelp } from "../src/config/tool-result-help.ts";
 import { getFieldGuidance } from "../src/config/tool-field-help.ts";
 
-test("all ten tools own distinct search intent, result copy and crawlable guide content", () => {
-  assert.equal(tools.length, 10);
+test("all tools own distinct search intent, result copy and crawlable guide content", () => {
+  assert.equal(tools.length, 12);
   assert.deepEqual(Object.keys(toolSeo).sort(), tools.map((tool) => tool.slug).sort());
   assert.deepEqual(Object.keys(toolDepth).sort(), tools.map((tool) => tool.slug).sort());
   const primaryKeywords = new Set();

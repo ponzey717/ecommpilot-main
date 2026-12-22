@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdvancedCalculator } from "@/components/tools/advanced-calculator";
 import { HtmlCleaner } from "@/components/tools/html-cleaner";
+import { DropshipProfitCalculator } from "@/components/tools/dropship-profit-calculator";
+import { ReturnCostCalculator } from "@/components/tools/return-cost-calculator";
 import { ImageResizer } from "@/components/tools/image-resizer";
 import { PageShell } from "@/components/site/page-shell";
 import { ToolPageIntro } from "@/components/tools/tool-page-intro";
@@ -38,7 +40,7 @@ export default async function ToolPage({ params }: Props) {
     <JsonLd data={[softwareApplicationSchema({ name: tool.title, description: tool.summary, path }), breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Free Tools", path: "/free-tools" }, { name: tool.title, path }])]} />
     <ToolPageIntro title={tool.title} description={tool.summary} />
     <section className="tool-page-body"><div className="site-container tool-layout"><div className="tool-main">
-      {slug === "ebay-image-resizer" ? <ImageResizer /> : slug === "ebay-html-description-cleaner" ? <HtmlCleaner /> : <AdvancedCalculator slug={slug as Parameters<typeof AdvancedCalculator>[0]["slug"]} />}
+      {slug === "ebay-dropshipping-profit-calculator" ? <DropshipProfitCalculator /> : slug === "ebay-return-cost-calculator" ? <ReturnCostCalculator /> : slug === "ebay-image-resizer" ? <ImageResizer /> : slug === "ebay-html-description-cleaner" ? <HtmlCleaner /> : <AdvancedCalculator slug={slug as Parameters<typeof AdvancedCalculator>[0]["slug"]} />}
       <AdSlot size="banner" id="tool-under-result" />
       <ToolGuide slug={slug} />
       {toolGuides[slug] ? <ToolLongform slug={slug} guide={toolGuides[slug]} /> : null}

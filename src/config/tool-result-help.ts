@@ -9,4 +9,6 @@ export const toolResultHelp: Record<string, string> = {
   "ebay-sell-through-rate-calculator": "This is sold ÷ (sold + active) from your supplied counts. It is not live eBay data and should not be labeled as verified exact-variation demand without matching evidence.",
   "ebay-image-resizer": "Compare dimensions and file size, then inspect the image itself. A smaller file is useful only if the product stays clear and accurately represented.",
   "ebay-html-description-cleaner": "The output keeps a limited set of readable markup. Review removed formatting, links and product claims in eBay's editor before use.",
+  "ebay-dropshipping-profit-calculator": "Profit per sale is the order total minus fees, ad fee, supplier cost and the returns allowance. The break-even price is the lowest price where that profit is zero. Monthly profit assumes the order count you entered.",
+  "ebay-return-cost-calculator": "Average profit blends kept and returned orders at your return rate. The break-even return rate is where that average falls to zero. Fee credit on refunds varies, so check your own statement.",
 };
