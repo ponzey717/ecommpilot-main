@@ -1446,3 +1446,5 @@ textarea.catalog-input {
 .tool-shot { margin:24px 0; }
 .tool-shot img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid #dbe5f5; box-shadow:0 14px 40px rgba(7,26,61,.12); }
 .tool-shot figcaption { margin-top:10px; font-size:.9rem; color:#4b5d7a; }
+.ac-widget { margin:24px 0; padding:18px; border:1px solid #cfe0ff; border-radius:16px; background:#f4f8ff; }
+.ac-widget-title { margin:0 0 10px; font:800 1rem var(--font-manrope),sans-serif; color:#071a3d; }

@@ -16,7 +16,7 @@ export type GrowthGuide = {
   processFlowTitle?: string;
   decisionCheckTitle?: string;
   decisionChecks?: string[];
-  sections: { heading: string; paragraphs: string[]; bullets?: string[]; subsections?: { heading: string; paragraphs: string[] }[]; table?: { caption: string; headers: string[]; rows: string[][] } }[];
+  sections: { heading: string; paragraphs: string[]; bullets?: string[]; subsections?: { heading: string; paragraphs: string[] }[]; table?: { caption: string; headers: string[]; rows: string[][] }; figure?: { src: string; alt: string; caption: string }; widget?: "fee-check" }[];
   tools: { label: string; href: string }[];
   sources: { label: string; url: string; checkedAt: string }[];
   screenshotRequirements: string[];
