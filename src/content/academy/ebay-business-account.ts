@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay business account",
   region: "US, UK and other eBay sites",
   status: "published",
-  datePublished: "2027-03-22T06:00:00Z",
+  datePublished: "2027-01-11T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 16,

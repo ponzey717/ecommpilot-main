@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "how to sell on ebay",
   region: "United States (eBay.com), with notes for other sites",
   status: "published",
-  datePublished: "2027-05-03T06:00:00Z",
+  datePublished: "2027-02-04T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Start selling",
   readingMinutes: 19,

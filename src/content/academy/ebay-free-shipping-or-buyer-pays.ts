@@ -3,7 +3,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const freeShipping: GrowthGuide = {
   slug: "ebay-free-shipping-or-buyer-pays", title: "eBay Shipping Calculator: Free Shipping or Buyer Pays?",
   description: "Use an eBay shipping calculator the right way: set free, flat or calculated shipping, price in delivery cost and see your real profit with worked examples.",
-  primaryKeyword: "ebay shipping calculator", region: "US, UK and Australia", status: "published", datePublished: "2027-01-07T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay shipping calculator", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Operations", readingMinutes: 17,
   lead: "An eBay shipping calculator tells you what delivery costs. It does not tell you what you keep. Free shipping is not free for you. You pay for delivery either way. The real choice is how you show the price to the buyer, and whether you raise it enough to cover delivery.",
   introSummary: "An eBay shipping calculator gives you the delivery cost; a profit check turns it into a price. If the total the buyer pays is the same, your profit is the same, because eBay's fee is on the total sale amount. Free shipping only costs you when you do not raise the item price to cover delivery. Buyers often prefer free shipping, so many sellers fold delivery into the price.",

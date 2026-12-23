@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay vat",
   region: "United Kingdom",
   status: "published",
-  datePublished: "2027-04-26T06:00:00Z",
+  datePublished: "2027-01-31T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 17,

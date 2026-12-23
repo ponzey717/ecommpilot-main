@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay dropshipping software",
   region: "US, UK and Australia",
   status: "published",
-  datePublished: "2027-03-04T06:00:00Z",
+  datePublished: "2027-01-01T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Operations",
   readingMinutes: 16,

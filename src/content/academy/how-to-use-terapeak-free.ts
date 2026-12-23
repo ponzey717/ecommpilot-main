@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "terapeak",
   region: "US, UK, Australia and Canada",
   status: "published",
-  datePublished: "2027-02-12T06:00:00Z",
+  datePublished: "2026-12-23T00:00:00Z",
   dateModified: "2026-12-22",
   topic: "Research",
   readingMinutes: 15,

@@ -3,7 +3,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const findSoldItems: GrowthGuide = {
   slug: "how-to-find-ebay-sold-items", title: "eBay Sold Items: How to Find Them and Use the Data",
   description: "Find eBay sold items on desktop, app and Seller Hub, see your own sales, go beyond 90 days with Product Research, and turn sold prices into a safe pricing decision.",
-  primaryKeyword: "ebay sold items", region: "US, UK and Australia", status: "published", datePublished: "2026-12-26T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay sold items", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Research", readingMinutes: 13,
   lead: "eBay sold items are the best proof of what buyers really pay. Active listings only show what sellers hope for. This guide shows every way to find sold items, how far back each one goes, how to read the numbers and how to turn them into a buying and pricing decision.",
   introSummary: "To see eBay sold items, search for your product, open the filters and tick Sold Items. The results show items that sold recently, with the price paid. Use exact search words, match condition, and compare the count with active listings to get a sell-through rate. For deeper data, use Product Research in Seller Hub.",

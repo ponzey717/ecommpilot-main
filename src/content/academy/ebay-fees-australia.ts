@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay fees australia",
   region: "Australia",
   status: "published",
-  datePublished: "2027-01-19T06:00:00Z",
+  datePublished: "2026-12-23T00:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fees",
   readingMinutes: 16,

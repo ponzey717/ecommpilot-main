@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay seller hub australia",
   region: "Australia",
   status: "published",
-  datePublished: "2027-05-13T06:00:00Z",
+  datePublished: "2027-02-10T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Start selling",
   readingMinutes: 16,
