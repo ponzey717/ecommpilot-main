@@ -7,7 +7,7 @@ export const dropshipEbay: GrowthGuide = {
   primaryKeyword: "how to dropship on ebay",
   region: "US, UK and Australia",
   status: "published",
-  datePublished: "2027-01-01T06:00:00Z",
+  datePublished: "2026-12-23T00:00:00Z",
   dateModified: "2026-12-22",
   topic: "Suppliers",
   readingMinutes: 22,

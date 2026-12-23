@@ -38,10 +38,10 @@ export default async function WinningProductsPage({
   return (
     <PageShell darkHeader>
       <PageHero
-        eyebrow="Winning Products"
+        eyebrow="Product ideas"
         badge="US · UK · AU"
-        title="Browse product opportunities with the research layer already attached."
-        description="Marketplace-style discovery for eBay dropshippers, with supplier, delivery and economics context designed to reduce guesswork."
+        title="Product ideas that already sell on eBay."
+        description="A winning product is an item that sells well on eBay and still leaves you a profit. Each idea shows sales, supplier, delivery and profit, so you can decide quickly."
       />
       <section className="py-12 md:py-16">
         <div className="site-container">

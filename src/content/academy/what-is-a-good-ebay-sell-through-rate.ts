@@ -3,7 +3,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const goodSellThrough: GrowthGuide = {
   slug: "what-is-a-good-ebay-sell-through-rate", title: "eBay Sell-Through Rate: Formula, Good Rates and Traps",
   description: "Learn how to calculate your eBay sell through rate, which formula to use, what counts as a good rate and the traps that mislead you, with worked examples.",
-  primaryKeyword: "ebay sell through rate", region: "US, UK and Australia", status: "published", datePublished: "2027-01-13T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay sell through rate", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Research", readingMinutes: 17,
   lead: "Your eBay sell through rate tells you how much of the supply buyers actually bought. It is a quick check on demand, but only if you use one formula, count the right things and read the number with care.",
   introSummary: "Sell-through compares items sold with items available. The calculator on this site uses sold ÷ (sold + active) × 100: 30 sold and 70 active gives 30%. Other sellers use sold ÷ listed or sold ÷ active. There is no official standard, so pick one formula and keep to it.",

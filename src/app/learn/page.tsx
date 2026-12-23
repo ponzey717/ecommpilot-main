@@ -42,19 +42,14 @@ export default async function LearnPage({ searchParams }: Props) {
       <section className="ac-hero">
         <div className="site-container ac-hero-inner">
           <div>
-            <h1>Learn to sell on eBay, one clear step at a time.</h1>
-            <p>Fees, finding products, suppliers, listings and fixes for common seller problems. Written in plain words.</p>
+            <h1>eBay seller guides</h1>
+            <p>Simple answers about fees, profit, shipping and getting started. Pick a topic or search.</p>
             <form action="/learn" method="get" role="search" className="ac-search">
               <label htmlFor="academy-q" className="sr-only">Search guides</label>
               <input id="academy-q" name="q" type="search" defaultValue={q} placeholder="Search: fees, returns, titles…" maxLength={80} />
               <button type="submit" className="button button-cyan">Search</button>
             </form>
           </div>
-          <ul className="ac-hero-stats" aria-label="What you will find">
-            {guides.length > 0 ? <li><b>{guides.length}</b><span>{guides.length === 1 ? "guide" : "guides"}</span></li> : null}
-            <li><b>{liveTools().length}</b><span>free tools</span></li>
-            <li><b>US · UK · AU</b><span>eBay markets</span></li>
-          </ul>
         </div>
       </section>
 
@@ -94,7 +89,6 @@ export default async function LearnPage({ searchParams }: Props) {
                     <div className="ac-card-body">
                       <span className="ac-tag">{topicLabel(guide.topic)}</span>
                       <h3>{guide.title}</h3>
-                      <p>{guide.description}</p>
                       <span className="ac-meta">{guide.readingMinutes} min read</span>
                     </div>
                   </Link>

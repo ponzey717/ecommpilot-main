@@ -9,7 +9,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay account suspended",
   region: "US, UK and Australia",
   status: "published",
-  datePublished: "2027-04-12T06:00:00Z",
+  datePublished: "2027-01-23T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 19,

@@ -12,15 +12,14 @@ test("locked navigation and focused homepage journey remain present", async () =
     source("src/app/page.tsx"),
   ]);
   for (const label of [
-    "Find Products",
+    "Product Ideas",
     "Free Tools",
     "Start Here",
-    "Seller Academy",
+    "Guides",
   ]) assert.ok(header.includes(label), label);
   // Memberships are paused: no member login, pricing or sign-up controls in the public header.
   assert.equal(header.includes("AccountControl"), false);
   assert.equal(header.includes("routes.pricing"), false);
-  assert.ok(header.includes("routes.trending"));
   assert.ok(home.includes("Free eBay seller tools,"));
   assert.ok(home.includes("Calculate my fees"));
   assert.ok(home.includes("What do you want to do?"));

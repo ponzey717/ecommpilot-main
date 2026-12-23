@@ -3,7 +3,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const promotedWorthIt: GrowthGuide = {
   slug: "are-ebay-promoted-listings-worth-it", title: "eBay Promoted Listings: Are They Worth It? Rates and Profit",
   description: "eBay Promoted Listings explained: how ad fees work, General vs Priority ads, your break-even ad rate and when ads pay off, with worked profit examples.",
-  primaryKeyword: "ebay promoted listings", region: "US, UK and Australia", status: "published", datePublished: "2027-01-04T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay promoted listings", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Fees", readingMinutes: 18,
   lead: "eBay Promoted Listings can add sales, but every promoted sale carries an extra fee. Whether it is worth it depends on your margin and on one hard question: would the sale have happened without the ad?",
   introSummary: "eBay Promoted Listings (General strategy) is a cost-per-sale ad. You choose an ad rate and pay it only on sales that came through the ad, on top of normal fees. On a $40 sale earning $12.16 before ads, a 10% ad rate costs $4.00 and leaves $8.16. The most you could pay before that sale loses money is 30.4%.",

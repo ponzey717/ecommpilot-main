@@ -4,7 +4,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const ebayFeesExplained: GrowthGuide = {
   slug: "ebay-fees-explained", title: "eBay Seller Fees Explained (2026): What You Pay and Keep",
   description: "eBay seller fees in plain words: final value fee, per-order fee, insertion fees, surcharges and ad costs for US, UK and AU, with worked examples and a calculator.",
-  primaryKeyword: "ebay seller fees", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay seller fees", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Fees", readingMinutes: 14,
   lead: "eBay seller fees look complicated, but most sales on eBay.com come down to two charges: 13.6% of the total sale amount plus a small per-order fee. This guide explains every fee in plain words, shows what changes in other categories, the UK and Australia, and works through real examples so you know what you keep.",
   introSummary: "eBay seller fees on eBay.com for a typical sale in most categories are 13.6% of the total sale amount (up to $7,500) plus $0.30 or $0.40 per order. The total includes shipping you charge the buyer. Other fees apply only when you choose extras, such as ads, or when your seller level drops. UK and Australian fees follow different rules.",

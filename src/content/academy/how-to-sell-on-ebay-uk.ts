@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "how to sell on ebay uk",
   region: "United Kingdom",
   status: "published",
-  datePublished: "2027-05-06T06:00:00Z",
+  datePublished: "2027-02-06T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Start selling",
   readingMinutes: 16,

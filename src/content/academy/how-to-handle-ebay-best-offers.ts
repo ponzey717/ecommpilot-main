@@ -3,7 +3,7 @@ import type { GrowthGuide } from "@/content/growth-guides";
 export const handleBestOffers: GrowthGuide = {
   slug: "how-to-handle-ebay-best-offers", title: "eBay Best Offer Calculator: Accept, Counter or Decline",
   description: "Use an eBay best offer calculator to find your break-even and lowest profitable offer, set auto-accept and auto-decline limits and write counteroffers.",
-  primaryKeyword: "ebay best offer calculator", region: "US, UK and Australia", status: "published", datePublished: "2027-01-10T06:00:00Z", dateModified: "2026-12-22",
+  primaryKeyword: "ebay best offer calculator", region: "US, UK and Australia", status: "published", datePublished: "2026-12-23T00:00:00Z", dateModified: "2026-12-22",
   topic: "Economics", readingMinutes: 17,
   lead: "An eBay best offer calculator turns a stressful decision into a sum. A buyer offers less than your price. Should you accept? The answer is a number you can work out before the offer arrives: the lowest price that still leaves the profit you need.",
   introSummary: "An eBay best offer calculator finds the lowest offer you can accept. Before you answer a Best Offer, know your break-even price and your target-profit price. On a $50 listing that cost $20 plus $5 delivery, any offer under $29.40 loses money, and you need $35.19 to make $5. Set auto-decline near break-even and auto-accept near your target.",

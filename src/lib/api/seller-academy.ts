@@ -26,24 +26,12 @@ function localPublishedGuides(): GrowthGuide[] {
   return academyGuides.filter((guide) => guide.status === "published" && Date.parse(guide.datePublished ?? "") <= Date.now());
 }
 
-async function fetchApiGuides(): Promise<GrowthGuide[]> {
-  const origin = apiOrigin();
-  if (!origin) return [];
-  try {
-    const response = await fetch(new URL("/api/public/editorial", origin), { cache: "no-store", signal: AbortSignal.timeout(8000) });
-    if (!response.ok) return [];
-    const payload: unknown = await response.json();
-    if (!payload || typeof payload !== "object" || !Array.isArray((payload as { articles?: unknown }).articles)) return [];
-    return (payload as { articles: unknown[] }).articles.filter(validArticle).map((article) => ({ ...article, status: "published" as const }));
-  } catch { return []; }
-}
 
 // Guides written in this repository come first; guides from the app API follow. Slugs are unique.
 export async function getPublishedAcademyGuides(): Promise<GrowthGuide[]> {
   const local = localPublishedGuides();
-  const seen = new Set(local.map((guide) => guide.slug));
-  const remote = (await fetchApiGuides()).filter((guide) => !seen.has(guide.slug));
-  return [...local, ...remote].sort((a, b) => Date.parse(b.datePublished ?? "") - Date.parse(a.datePublished ?? ""));
+  // The older app-written guides are no longer listed: the Academy shows the SEO guides written for this site only.
+  return [...local].sort((a, b) => Date.parse(b.datePublished ?? "") - Date.parse(a.datePublished ?? ""));
 }
 
 export async function getPublishedAcademyGuide(slug: string): Promise<GrowthGuide | undefined> {

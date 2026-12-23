@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay international shipping",
   region: "US, UK (with notes for other sites)",
   status: "published",
-  datePublished: "2027-03-18T06:00:00Z",
+  datePublished: "2027-01-09T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 16,

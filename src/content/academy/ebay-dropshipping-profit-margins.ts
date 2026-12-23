@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "dropshipping profit calculator",
   region: "US, UK and Australia",
   status: "published",
-  datePublished: "2027-02-22T06:00:00Z",
+  datePublished: "2026-12-26T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Economics",
   readingMinutes: 17,

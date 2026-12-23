@@ -9,7 +9,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay vero",
   region: "US (eBay.com), with notes for other sites",
   status: "published",
-  datePublished: "2027-04-08T06:00:00Z",
+  datePublished: "2027-01-21T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 19,

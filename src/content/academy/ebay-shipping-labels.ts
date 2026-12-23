@@ -8,7 +8,7 @@ export const guide: GrowthGuide = {
   primaryKeyword: "ebay shipping labels",
   region: "US (with notes for UK and Australia)",
   status: "published",
-  datePublished: "2027-03-15T06:00:00Z",
+  datePublished: "2027-01-07T06:00:00Z",
   dateModified: "2026-12-22",
   topic: "Fix a problem",
   readingMinutes: 16,

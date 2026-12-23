@@ -7,7 +7,7 @@ export const priceItems: GrowthGuide = {
   primaryKeyword: "ebay margin calculator",
   region: "US, UK and Australia",
   status: "published",
-  datePublished: "2026-12-29T06:00:00Z",
+  datePublished: "2026-12-23T00:00:00Z",
   dateModified: "2026-12-22",
   topic: "Economics",
   readingMinutes: 18,
